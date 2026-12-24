@@ -1,0 +1,1480 @@
+category,cause,var,value,multiplier,relative_risk,population_share,source
+mix,Cardiovascular Diseases,sex,Male,1.219,1.219,0.5,original
+mix,Coronary Heart Diseases,sex,Male,1.375,1.375,0.5,original
+mix,Stroke,sex,Male,1.026,1.026,0.5,original
+mix,Cancer,sex,Male,1.184,1.184,0.5,original
+mix,COVID-19,sex,Male,1.267,1.267,0.5,original
+mix,Alzheimer’s Disease,sex,Male,0.781,0.781,0.5,original
+mix,Chronic Lower Respiratory Diseases,sex,Male,1.104,1.104,0.5,original
+mix,Diabetes,sex,Male,1.258,1.258,0.5,original
+mix,Drug Overdose,sex,Male,1.426,1.426,0.5,original
+mix,Motor Vehicle Accident,sex,Male,1.481,1.481,0.5,original
+mix,Fall,sex,Male,1.214,1.214,0.5,original
+mix,Influenza and Pneumonia,sex,Male,1.215,1.215,0.5,original
+mix,Kidney Diseases,sex,Male,1.213,1.213,0.5,original
+mix,Suicide,sex,Male,1.63,1.63,0.5,original
+mix,Liver Diseases,sex,Male,1.316,1.316,0.5,original
+mix,Septicemia,sex,Male,1.113,1.113,0.5,original
+mix,All other causes,sex,Male,1,1,0.5,original
+mix,Cardiovascular Diseases,sex,Female,0.816,0.816,0.5,original
+mix,Coronary Heart Diseases,sex,Female,0.698,0.698,0.5,original
+mix,Stroke,sex,Female,0.964,0.964,0.5,original
+mix,Cancer,sex,Female,0.863,0.863,0.5,original
+mix,COVID-19,sex,Female,0.784,0.784,0.5,original
+mix,Alzheimer’s Disease,sex,Female,1.142,1.142,0.5,original
+mix,Chronic Lower Respiratory Diseases,sex,Female,0.923,0.923,0.5,original
+mix,Diabetes,sex,Female,0.786,0.786,0.5,original
+mix,Drug Overdose,sex,Female,0.578,0.578,0.5,original
+mix,Motor Vehicle Accident,sex,Female,0.534,0.534,0.5,original
+mix,Fall,sex,Female,0.816,0.816,0.5,original
+mix,Influenza and Pneumonia,sex,Female,0.846,0.846,0.5,original
+mix,Kidney Diseases,sex,Female,0.843,0.843,0.5,original
+mix,Suicide,sex,Female,0.407,0.407,0.5,original
+mix,Liver Diseases,sex,Female,0.707,0.707,0.5,original
+mix,Septicemia,sex,Female,0.918,0.918,0.5,original
+mix,All other causes,sex,Female,1,1,0.5,original
+mix,Cardiovascular Diseases,region,East Asia & Pacific,1.11,1.11,1,"original, rescaled"
+mix,Coronary Heart Diseases,region,East Asia & Pacific,1.088,1.088,1,"original, rescaled"
+mix,Stroke,region,East Asia & Pacific,1.131,1.131,1,"original, rescaled"
+mix,Cancer,region,East Asia & Pacific,0.7482,0.7482,1,"original, rescaled"
+mix,COVID-19,region,East Asia & Pacific,0.06423,0.06423,1,"original, rescaled"
+mix,Alzheimer’s Disease,region,East Asia & Pacific,0.7359,0.7359,1,"original, rescaled"
+mix,Chronic Lower Respiratory Diseases,region,East Asia & Pacific,1.003,1.003,1,"original, rescaled"
+mix,Diabetes,region,East Asia & Pacific,0.8202,0.8202,1,"original, rescaled"
+mix,Drug Overdose,region,East Asia & Pacific,0.03756,0.03756,1,"original, rescaled"
+mix,Motor Vehicle Accident,region,East Asia & Pacific,1.285,1.285,1,"original, rescaled"
+mix,Fall,region,East Asia & Pacific,1,1,1,"original, rescaled"
+mix,Influenza and Pneumonia,region,East Asia & Pacific,1.052,1.052,1,"original, rescaled"
+mix,Kidney Diseases,region,East Asia & Pacific,0.6108,0.6108,1,"original, rescaled"
+mix,Suicide,region,East Asia & Pacific,0.6106,0.6106,1,"original, rescaled"
+mix,Liver Diseases,region,East Asia & Pacific,0.7943,0.7943,1,"original, rescaled"
+mix,Septicemia,region,East Asia & Pacific,1.5,1.5,1,"original, rescaled"
+mix,All other causes,region,East Asia & Pacific,1,1,1,"original, rescaled"
+mix,Cardiovascular Diseases,region,Europe & Central Asia,1.335,1.335,1,"original, rescaled"
+mix,Coronary Heart Diseases,region,Europe & Central Asia,1.34,1.34,1,"original, rescaled"
+mix,Stroke,region,Europe & Central Asia,1.329,1.329,1,"original, rescaled"
+mix,Cancer,region,Europe & Central Asia,0.8722,0.8722,1,"original, rescaled"
+mix,COVID-19,region,Europe & Central Asia,0.6153,0.6153,1,"original, rescaled"
+mix,Alzheimer’s Disease,region,Europe & Central Asia,0.8349,0.8349,1,"original, rescaled"
+mix,Chronic Lower Respiratory Diseases,region,Europe & Central Asia,0.5445,0.5445,1,"original, rescaled"
+mix,Diabetes,region,Europe & Central Asia,0.7224,0.7224,1,"original, rescaled"
+mix,Drug Overdose,region,Europe & Central Asia,0.1114,0.1114,1,"original, rescaled"
+mix,Motor Vehicle Accident,region,Europe & Central Asia,0.7415,0.7415,1,"original, rescaled"
+mix,Fall,region,Europe & Central Asia,1,1,1,"original, rescaled"
+mix,Influenza and Pneumonia,region,Europe & Central Asia,0.9903,0.9903,1,"original, rescaled"
+mix,Kidney Diseases,region,Europe & Central Asia,0.5169,0.5169,1,"original, rescaled"
+mix,Suicide,region,Europe & Central Asia,1.032,1.032,1,"original, rescaled"
+mix,Liver Diseases,region,Europe & Central Asia,1.054,1.054,1,"original, rescaled"
+mix,Septicemia,region,Europe & Central Asia,1.5,1.5,1,"original, rescaled"
+mix,All other causes,region,Europe & Central Asia,1,1,1,"original, rescaled"
+mix,Cardiovascular Diseases,region,Latin America & Caribbean,0.8798,0.8798,1,"original, rescaled"
+mix,Coronary Heart Diseases,region,Latin America & Caribbean,0.86240000000000006,0.86240000000000006,1,"original, rescaled"
+mix,Stroke,region,Latin America & Caribbean,0.9104,0.9104,1,"original, rescaled"
+mix,Cancer,region,Latin America & Caribbean,0.6569,0.6569,1,"original, rescaled"
+mix,COVID-19,region,Latin America & Caribbean,1.008,1.008,1,"original, rescaled"
+mix,Alzheimer’s Disease,region,Latin America & Caribbean,0.916,0.916,1,"original, rescaled"
+mix,Chronic Lower Respiratory Diseases,region,Latin America & Caribbean,0.696,0.696,1,"original, rescaled"
+mix,Diabetes,region,Latin America & Caribbean,1.919,1.919,1,"original, rescaled"
+mix,Drug Overdose,region,Latin America & Caribbean,0.02,0.02,1,"original, rescaled"
+mix,Motor Vehicle Accident,region,Latin America & Caribbean,1.117,1.117,1,"original, rescaled"
+mix,Fall,region,Latin America & Caribbean,1,1,1,"original, rescaled"
+mix,Influenza and Pneumonia,region,Latin America & Caribbean,2.029,2.029,1,"original, rescaled"
+mix,Kidney Diseases,region,Latin America & Caribbean,1.474,1.474,1,"original, rescaled"
+mix,Suicide,region,Latin America & Caribbean,0.4083,0.4083,1,"original, rescaled"
+mix,Liver Diseases,region,Latin America & Caribbean,1.218,1.218,1,"original, rescaled"
+mix,Septicemia,region,Latin America & Caribbean,2,2,1,"original, rescaled"
+mix,All other causes,region,Latin America & Caribbean,1,1,1,"original, rescaled"
+mix,Cardiovascular Diseases,region,Middle East & North Africa,1.663,1.663,1,"original, rescaled"
+mix,Coronary Heart Diseases,region,Middle East & North Africa,1.615,1.615,1,"original, rescaled"
+mix,Stroke,region,Middle East & North Africa,1.756,1.756,1,"original, rescaled"
+mix,Cancer,region,Middle East & North Africa,0.4776,0.4776,1,"original, rescaled"
+mix,COVID-19,region,Middle East & North Africa,0.474,0.474,1,"original, rescaled"
+mix,Alzheimer’s Disease,region,Middle East & North Africa,0.7798,0.7798,1,"original, rescaled"
+mix,Chronic Lower Respiratory Diseases,region,Middle East & North Africa,0.5609,0.5609,1,"original, rescaled"
+mix,Diabetes,region,Middle East & North Africa,1.279,1.279,1,"original, rescaled"
+mix,Drug Overdose,region,Middle East & North Africa,0.07472,0.07472,1,"original, rescaled"
+mix,Motor Vehicle Accident,region,Middle East & North Africa,1.731,1.731,1,"original, rescaled"
+mix,Fall,region,Middle East & North Africa,1,1,1,"original, rescaled"
+mix,Influenza and Pneumonia,region,Middle East & North Africa,1.078,1.078,1,"original, rescaled"
+mix,Kidney Diseases,region,Middle East & North Africa,1.211,1.211,1,"original, rescaled"
+mix,Suicide,region,Middle East & North Africa,0.2975,0.2975,1,"original, rescaled"
+mix,Liver Diseases,region,Middle East & North Africa,1.455,1.455,1,"original, rescaled"
+mix,Septicemia,region,Middle East & North Africa,2,2,1,"original, rescaled"
+mix,All other causes,region,Middle East & North Africa,1,1,1,"original, rescaled"
+mix,Cardiovascular Diseases,region,North America,1,1,1,"original, rescaled"
+mix,Coronary Heart Diseases,region,North America,1,1,1,"original, rescaled"
+mix,Stroke,region,North America,1,1,1,"original, rescaled"
+mix,Cancer,region,North America,1,1,1,"original, rescaled"
+mix,COVID-19,region,North America,1,1,1,"original, rescaled"
+mix,Alzheimer’s Disease,region,North America,1,1,1,"original, rescaled"
+mix,Chronic Lower Respiratory Diseases,region,North America,1,1,1,"original, rescaled"
+mix,Diabetes,region,North America,1,1,1,"original, rescaled"
+mix,Drug Overdose,region,North America,1,1,1,"original, rescaled"
+mix,Motor Vehicle Accident,region,North America,1,1,1,"original, rescaled"
+mix,Fall,region,North America,1,1,1,"original, rescaled"
+mix,Influenza and Pneumonia,region,North America,1,1,1,"original, rescaled"
+mix,Kidney Diseases,region,North America,1,1,1,"original, rescaled"
+mix,Suicide,region,North America,1,1,1,"original, rescaled"
+mix,Liver Diseases,region,North America,1,1,1,"original, rescaled"
+mix,Septicemia,region,North America,1,1,1,"original, rescaled"
+mix,All other causes,region,North America,1,1,1,"original, rescaled"
+mix,Cardiovascular Diseases,region,South Asia,1.027,1.027,1,"original, rescaled"
+mix,Coronary Heart Diseases,region,South Asia,0.9764,0.9764,1,"original, rescaled"
+mix,Stroke,region,South Asia,1.103,1.103,1,"original, rescaled"
+mix,Cancer,region,South Asia,0.3768,0.3768,1,"original, rescaled"
+mix,COVID-19,region,South Asia,0.179,0.179,1,"original, rescaled"
+mix,Alzheimer’s Disease,region,South Asia,0.4823,0.4823,1,"original, rescaled"
+mix,Chronic Lower Respiratory Diseases,region,South Asia,1.689,1.689,1,"original, rescaled"
+mix,Diabetes,region,South Asia,1.124,1.124,1,"original, rescaled"
+mix,Drug Overdose,region,South Asia,0.02375,0.02375,1,"original, rescaled"
+mix,Motor Vehicle Accident,region,South Asia,0.8769,0.8769,1,"original, rescaled"
+mix,Fall,region,South Asia,1,1,1,"original, rescaled"
+mix,Influenza and Pneumonia,region,South Asia,1.807,1.807,1,"original, rescaled"
+mix,Kidney Diseases,region,South Asia,0.7691,0.7691,1,"original, rescaled"
+mix,Suicide,region,South Asia,0.755,0.755,1,"original, rescaled"
+mix,Liver Diseases,region,South Asia,0.959,0.959,1,"original, rescaled"
+mix,Septicemia,region,South Asia,4,4,1,"original, rescaled"
+mix,All other causes,region,South Asia,1,1,1,"original, rescaled"
+mix,Cardiovascular Diseases,region,Sub-Saharan Africa,0.7313,0.7313,1,"original, rescaled"
+mix,Coronary Heart Diseases,region,Sub-Saharan Africa,0.7602,0.7602,1,"original, rescaled"
+mix,Stroke,region,Sub-Saharan Africa,0.776,0.776,1,"original, rescaled"
+mix,Cancer,region,Sub-Saharan Africa,0.3225,0.3225,1,"original, rescaled"
+mix,COVID-19,region,Sub-Saharan Africa,0.149,0.149,1,"original, rescaled"
+mix,Alzheimer’s Disease,region,Sub-Saharan Africa,0.5836,0.5836,1,"original, rescaled"
+mix,Chronic Lower Respiratory Diseases,region,Sub-Saharan Africa,0.5335,0.5335,1,"original, rescaled"
+mix,Diabetes,region,Sub-Saharan Africa,1.077,1.077,1,"original, rescaled"
+mix,Drug Overdose,region,Sub-Saharan Africa,0.005561,0.005561,1,"original, rescaled"
+mix,Motor Vehicle Accident,region,Sub-Saharan Africa,0.3707,0.3707,1,"original, rescaled"
+mix,Fall,region,Sub-Saharan Africa,1,1,1,"original, rescaled"
+mix,Influenza and Pneumonia,region,Sub-Saharan Africa,2.974,2.974,1,"original, rescaled"
+mix,Kidney Diseases,region,Sub-Saharan Africa,0.725,0.725,1,"original, rescaled"
+mix,Suicide,region,Sub-Saharan Africa,0.1797,0.1797,1,"original, rescaled"
+mix,Liver Diseases,region,Sub-Saharan Africa,0.8975,0.8975,1,"original, rescaled"
+mix,Septicemia,region,Sub-Saharan Africa,6,6,1,"original, rescaled"
+mix,All other causes,region,Sub-Saharan Africa,1,1,1,"original, rescaled"
+risk,Cardiovascular Diseases,race,White,0.9815,0.9815,0.66,"original, level set to cdc life expectancy by race"
+risk,Coronary Heart Diseases,race,White,1.003,1.003,0.66,"original, level set to cdc life expectancy by race"
+risk,Stroke,race,White,0.9655,0.9655,0.66,"original, level set to cdc life expectancy by race"
+risk,Cancer,race,White,1.018,1.018,0.66,"original, level set to cdc life expectancy by race"
+risk,COVID-19,race,White,0.9354,0.9354,0.66,"original, level set to cdc life expectancy by race"
+risk,Alzheimer’s Disease,race,White,1.045,1.045,0.66,"original, level set to cdc life expectancy by race"
+risk,Chronic Lower Respiratory Diseases,race,White,1.071,1.071,0.66,"original, level set to cdc life expectancy by race"
+risk,Diabetes,race,White,0.9044,0.9044,0.66,"original, level set to cdc life expectancy by race"
+risk,Drug Overdose,race,White,1.06,1.06,0.66,"original, level set to cdc life expectancy by race"
+risk,Motor Vehicle Accident,race,White,0.9935,0.9935,0.66,"original, level set to cdc life expectancy by race"
+risk,Fall,race,White,1.089,1.089,0.66,"original, level set to cdc life expectancy by race"
+risk,Influenza and Pneumonia,race,White,0.9865,0.9865,0.66,"original, level set to cdc life expectancy by race"
+risk,Kidney Diseases,race,White,0.8994,0.8994,0.66,"original, level set to cdc life expectancy by race"
+risk,Suicide,race,White,1.128,1.128,0.66,"original, level set to cdc life expectancy by race"
+risk,Liver Diseases,race,White,1.085,1.085,0.66,"original, level set to cdc life expectancy by race"
+risk,Septicemia,race,White,0.9605,0.9605,0.66,"original, level set to cdc life expectancy by race"
+risk,All other causes,race,White,1.002,1.002,0.66,"original, level set to cdc life expectancy by race"
+risk,Cardiovascular Diseases,race,Black,1.715,1.715,0.13,"original, level set to cdc life expectancy by race"
+risk,Coronary Heart Diseases,race,Black,1.522,1.522,0.13,"original, level set to cdc life expectancy by race"
+risk,Stroke,race,Black,1.779,1.779,0.13,"original, level set to cdc life expectancy by race"
+risk,Cancer,race,Black,1.4,1.4,0.13,"original, level set to cdc life expectancy by race"
+risk,COVID-19,race,Black,2.031,2.031,0.13,"original, level set to cdc life expectancy by race"
+risk,Alzheimer’s Disease,race,Black,1.174,1.174,0.13,"original, level set to cdc life expectancy by race"
+risk,Chronic Lower Respiratory Diseases,race,Black,1.007,1.007,0.13,"original, level set to cdc life expectancy by race"
+risk,Diabetes,race,Black,2.295,2.295,0.13,"original, level set to cdc life expectancy by race"
+risk,Drug Overdose,race,Black,1.526,1.526,0.13,"original, level set to cdc life expectancy by race"
+risk,Motor Vehicle Accident,race,Black,1.725,1.725,0.13,"original, level set to cdc life expectancy by race"
+risk,Fall,race,Black,0.6112,0.6112,0.13,"original, level set to cdc life expectancy by race"
+risk,Influenza and Pneumonia,race,Black,1.595,1.595,0.13,"original, level set to cdc life expectancy by race"
+risk,Kidney Diseases,race,Black,2.499,2.499,0.13,"original, level set to cdc life expectancy by race"
+risk,Suicide,race,Black,0.6865,0.6865,0.13,"original, level set to cdc life expectancy by race"
+risk,Liver Diseases,race,Black,0.8174,0.8174,0.13,"original, level set to cdc life expectancy by race"
+risk,Septicemia,race,Black,2.074,2.074,0.13,"original, level set to cdc life expectancy by race"
+risk,All other causes,race,Black,1.235,1.235,0.13,"original, level set to cdc life expectancy by race"
+risk,Cardiovascular Diseases,race,Asian,0.4596,0.4596,0.06,"original, level set to cdc life expectancy by race"
+risk,Coronary Heart Diseases,race,Asian,0.4707,0.4707,0.06,"original, level set to cdc life expectancy by race"
+risk,Stroke,race,Asian,0.6389,0.6389,0.06,"original, level set to cdc life expectancy by race"
+risk,Cancer,race,Asian,0.4849,0.4849,0.06,"original, level set to cdc life expectancy by race"
+risk,COVID-19,race,Asian,0.5852,0.5852,0.06,"original, level set to cdc life expectancy by race"
+risk,Alzheimer’s Disease,race,Asian,0.4264,0.4264,0.06,"original, level set to cdc life expectancy by race"
+risk,Chronic Lower Respiratory Diseases,race,Asian,0.2211,0.2211,0.06,"original, level set to cdc life expectancy by race"
+risk,Diabetes,race,Asian,0.5923,0.5923,0.06,"original, level set to cdc life expectancy by race"
+risk,Drug Overdose,race,Asian,0.1224,0.1224,0.06,"original, level set to cdc life expectancy by race"
+risk,Motor Vehicle Accident,race,Asian,0.2472,0.2472,0.06,"original, level set to cdc life expectancy by race"
+risk,Fall,race,Asian,0.4138,0.4138,0.06,"original, level set to cdc life expectancy by race"
+risk,Influenza and Pneumonia,race,Asian,0.6254,0.6254,0.06,"original, level set to cdc life expectancy by race"
+risk,Kidney Diseases,race,Asian,0.5038,0.5038,0.06,"original, level set to cdc life expectancy by race"
+risk,Suicide,race,Asian,0.3743,0.3743,0.06,"original, level set to cdc life expectancy by race"
+risk,Liver Diseases,race,Asian,0.2432,0.2432,0.06,"original, level set to cdc life expectancy by race"
+risk,Septicemia,race,Asian,0.3664,0.3664,0.06,"original, level set to cdc life expectancy by race"
+risk,All other causes,race,Asian,0.7897,0.7897,0.06,"original, level set to cdc life expectancy by race"
+risk,Cardiovascular Diseases,race,Indigenous,1.357,1.357,0.01,"original, level set to cdc life expectancy by race"
+risk,Coronary Heart Diseases,race,Indigenous,1.9,1.9,0.01,"original, level set to cdc life expectancy by race"
+risk,Stroke,race,Indigenous,1.353,1.353,0.01,"original, level set to cdc life expectancy by race"
+risk,Cancer,race,Indigenous,1.284,1.284,0.01,"original, level set to cdc life expectancy by race"
+risk,COVID-19,race,Indigenous,3.065,3.065,0.01,"original, level set to cdc life expectancy by race"
+risk,Alzheimer’s Disease,race,Indigenous,0.9794,0.9794,0.01,"original, level set to cdc life expectancy by race"
+risk,Chronic Lower Respiratory Diseases,race,Indigenous,1.327,1.327,0.01,"original, level set to cdc life expectancy by race"
+risk,Diabetes,race,Indigenous,3.053,3.053,0.01,"original, level set to cdc life expectancy by race"
+risk,Drug Overdose,race,Indigenous,1.91,1.91,0.01,"original, level set to cdc life expectancy by race"
+risk,Motor Vehicle Accident,race,Indigenous,2.714,2.714,0.01,"original, level set to cdc life expectancy by race"
+risk,Fall,race,Indigenous,1.607,1.607,0.01,"original, level set to cdc life expectancy by race"
+risk,Influenza and Pneumonia,race,Indigenous,2.175,2.175,0.01,"original, level set to cdc life expectancy by race"
+risk,Kidney Diseases,race,Indigenous,1.781,1.781,0.01,"original, level set to cdc life expectancy by race"
+risk,Suicide,race,Indigenous,2.512,2.512,0.01,"original, level set to cdc life expectancy by race"
+risk,Liver Diseases,race,Indigenous,5.755,5.755,0.01,"original, level set to cdc life expectancy by race"
+risk,Septicemia,race,Indigenous,1.914,1.914,0.01,"original, level set to cdc life expectancy by race"
+risk,All other causes,race,Indigenous,2.019,2.019,0.01,"original, level set to cdc life expectancy by race"
+risk,Cardiovascular Diseases,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Coronary Heart Diseases,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Stroke,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Cancer,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,COVID-19,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Alzheimer’s Disease,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Chronic Lower Respiratory Diseases,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Diabetes,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Drug Overdose,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Motor Vehicle Accident,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Fall,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Influenza and Pneumonia,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Kidney Diseases,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Suicide,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Liver Diseases,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Septicemia,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,All other causes,race,Other,1,1,0.14,"original, level set to cdc life expectancy by race"
+risk,Cardiovascular Diseases,inc,Poor,1.264,1.45,0.2,chetty2016
+risk,Coronary Heart Diseases,inc,Poor,1.264,1.45,0.2,chetty2016
+risk,Stroke,inc,Poor,1.264,1.45,0.2,chetty2016
+risk,Cancer,inc,Poor,1.155,1.25,0.2,chetty2016
+risk,COVID-19,inc,Poor,1.321,1.562,0.2,chetty2016
+risk,Alzheimer’s Disease,inc,Poor,1.076,1.118,0.2,chetty2016
+risk,Chronic Lower Respiratory Diseases,inc,Poor,1.378,1.682,0.2,chetty2016
+risk,Diabetes,inc,Poor,1.378,1.682,0.2,chetty2016
+risk,Drug Overdose,inc,Poor,1.436,1.812,0.2,chetty2016
+risk,Motor Vehicle Accident,inc,Poor,1.321,1.562,0.2,chetty2016
+risk,Fall,inc,Poor,1.128,1.204,0.2,chetty2016
+risk,Influenza and Pneumonia,inc,Poor,1.292,1.505,0.2,chetty2016
+risk,Kidney Diseases,inc,Poor,1.321,1.562,0.2,chetty2016
+risk,Suicide,inc,Poor,1.236,1.397,0.2,chetty2016
+risk,Liver Diseases,inc,Poor,1.378,1.682,0.2,chetty2016
+risk,Septicemia,inc,Poor,1.321,1.562,0.2,chetty2016
+risk,All other causes,inc,Poor,1.264,1.45,0.2,chetty2016
+risk,Cardiovascular Diseases,inc,Lower-middle,1.09,1.25,0.2,chetty2016
+risk,Coronary Heart Diseases,inc,Lower-middle,1.09,1.25,0.2,chetty2016
+risk,Stroke,inc,Lower-middle,1.09,1.25,0.2,chetty2016
+risk,Cancer,inc,Lower-middle,1.056,1.143,0.2,chetty2016
+risk,COVID-19,inc,Lower-middle,1.105,1.307,0.2,chetty2016
+risk,Alzheimer’s Disease,inc,Lower-middle,1.029,1.069,0.2,chetty2016
+risk,Chronic Lower Respiratory Diseases,inc,Lower-middle,1.119,1.367,0.2,chetty2016
+risk,Diabetes,inc,Lower-middle,1.119,1.367,0.2,chetty2016
+risk,Drug Overdose,inc,Lower-middle,1.133,1.429,0.2,chetty2016
+risk,Motor Vehicle Accident,inc,Lower-middle,1.105,1.307,0.2,chetty2016
+risk,Fall,inc,Lower-middle,1.047,1.118,0.2,chetty2016
+risk,Influenza and Pneumonia,inc,Lower-middle,1.098,1.278,0.2,chetty2016
+risk,Kidney Diseases,inc,Lower-middle,1.105,1.307,0.2,chetty2016
+risk,Suicide,inc,Lower-middle,1.082,1.222,0.2,chetty2016
+risk,Liver Diseases,inc,Lower-middle,1.119,1.367,0.2,chetty2016
+risk,Septicemia,inc,Lower-middle,1.105,1.307,0.2,chetty2016
+risk,All other causes,inc,Lower-middle,1.09,1.25,0.2,chetty2016
+risk,Cardiovascular Diseases,inc,Middle,0.959,1.1,0.25,chetty2016
+risk,Coronary Heart Diseases,inc,Middle,0.959,1.1,0.25,chetty2016
+risk,Stroke,inc,Middle,0.959,1.1,0.25,chetty2016
+risk,Cancer,inc,Middle,0.9784,1.059,0.25,chetty2016
+risk,COVID-19,inc,Middle,0.9479,1.121,0.25,chetty2016
+risk,Alzheimer’s Disease,inc,Middle,0.9903,1.029,0.25,chetty2016
+risk,Chronic Lower Respiratory Diseases,inc,Middle,0.936,1.143,0.25,chetty2016
+risk,Diabetes,inc,Middle,0.936,1.143,0.25,chetty2016
+risk,Drug Overdose,inc,Middle,0.9232,1.165,0.25,chetty2016
+risk,Motor Vehicle Accident,inc,Middle,0.9479,1.121,0.25,chetty2016
+risk,Fall,inc,Middle,0.9826,1.049,0.25,chetty2016
+risk,Influenza and Pneumonia,inc,Middle,0.9536,1.111,0.25,chetty2016
+risk,Kidney Diseases,inc,Middle,0.9479,1.121,0.25,chetty2016
+risk,Suicide,inc,Middle,0.9642,1.09,0.25,chetty2016
+risk,Liver Diseases,inc,Middle,0.936,1.143,0.25,chetty2016
+risk,Septicemia,inc,Middle,0.9479,1.121,0.25,chetty2016
+risk,All other causes,inc,Middle,0.959,1.1,0.25,chetty2016
+risk,Cardiovascular Diseases,inc,Upper-middle,0.8718,1,0.2,chetty2016
+risk,Coronary Heart Diseases,inc,Upper-middle,0.8718,1,0.2,chetty2016
+risk,Stroke,inc,Upper-middle,0.8718,1,0.2,chetty2016
+risk,Cancer,inc,Upper-middle,0.924,1,0.2,chetty2016
+risk,COVID-19,inc,Upper-middle,0.8455,1,0.2,chetty2016
+risk,Alzheimer’s Disease,inc,Upper-middle,0.9624,1,0.2,chetty2016
+risk,Chronic Lower Respiratory Diseases,inc,Upper-middle,0.8191,1,0.2,chetty2016
+risk,Diabetes,inc,Upper-middle,0.8191,1,0.2,chetty2016
+risk,Drug Overdose,inc,Upper-middle,0.7926,1,0.2,chetty2016
+risk,Motor Vehicle Accident,inc,Upper-middle,0.8455,1,0.2,chetty2016
+risk,Fall,inc,Upper-middle,0.9369,1,0.2,chetty2016
+risk,Influenza and Pneumonia,inc,Upper-middle,0.8587,1,0.2,chetty2016
+risk,Kidney Diseases,inc,Upper-middle,0.8455,1,0.2,chetty2016
+risk,Suicide,inc,Upper-middle,0.885,1,0.2,chetty2016
+risk,Liver Diseases,inc,Upper-middle,0.8191,1,0.2,chetty2016
+risk,Septicemia,inc,Upper-middle,0.8455,1,0.2,chetty2016
+risk,All other causes,inc,Upper-middle,0.8718,1,0.2,chetty2016
+risk,Cardiovascular Diseases,inc,Rich,0.7672,0.88,0.15,chetty2016
+risk,Coronary Heart Diseases,inc,Rich,0.7672,0.88,0.15,chetty2016
+risk,Stroke,inc,Rich,0.7672,0.88,0.15,chetty2016
+risk,Cancer,inc,Rich,0.8558,0.9262,0.15,chetty2016
+risk,COVID-19,inc,Rich,0.7253,0.8578,0.15,chetty2016
+risk,Alzheimer’s Disease,inc,Rich,0.9262,0.9624,0.15,chetty2016
+risk,Chronic Lower Respiratory Diseases,inc,Rich,0.6848,0.8361,0.15,chetty2016
+risk,Diabetes,inc,Rich,0.6848,0.8361,0.15,chetty2016
+risk,Drug Overdose,inc,Rich,0.646,0.815,0.15,chetty2016
+risk,Motor Vehicle Accident,inc,Rich,0.7253,0.8578,0.15,chetty2016
+risk,Fall,inc,Rich,0.8789,0.9381,0.15,chetty2016
+risk,Influenza and Pneumonia,inc,Rich,0.746,0.8688,0.15,chetty2016
+risk,Kidney Diseases,inc,Rich,0.7253,0.8578,0.15,chetty2016
+risk,Suicide,inc,Rich,0.7888,0.8913,0.15,chetty2016
+risk,Liver Diseases,inc,Rich,0.6848,0.8361,0.15,chetty2016
+risk,Septicemia,inc,Rich,0.7253,0.8578,0.15,chetty2016
+risk,All other causes,inc,Rich,0.7672,0.88,0.15,chetty2016
+risk,Cardiovascular Diseases,edu,No Formal Schooling,1.304,1,0.01,chain2024
+risk,Coronary Heart Diseases,edu,No Formal Schooling,1.304,1,0.01,chain2024
+risk,Stroke,edu,No Formal Schooling,1.304,1,0.01,chain2024
+risk,Cancer,edu,No Formal Schooling,1.173,1,0.01,chain2024
+risk,COVID-19,edu,No Formal Schooling,1.375,1,0.01,chain2024
+risk,Alzheimer’s Disease,edu,No Formal Schooling,1.083,1,0.01,chain2024
+risk,Chronic Lower Respiratory Diseases,edu,No Formal Schooling,1.449,1,0.01,chain2024
+risk,Diabetes,edu,No Formal Schooling,1.449,1,0.01,chain2024
+risk,Drug Overdose,edu,No Formal Schooling,1.526,1,0.01,chain2024
+risk,Motor Vehicle Accident,edu,No Formal Schooling,1.375,1,0.01,chain2024
+risk,Fall,edu,No Formal Schooling,1.143,1,0.01,chain2024
+risk,Influenza and Pneumonia,edu,No Formal Schooling,1.339,1,0.01,chain2024
+risk,Kidney Diseases,edu,No Formal Schooling,1.375,1,0.01,chain2024
+risk,Suicide,edu,No Formal Schooling,1.27,1,0.01,chain2024
+risk,Liver Diseases,edu,No Formal Schooling,1.449,1,0.01,chain2024
+risk,Septicemia,edu,No Formal Schooling,1.375,1,0.01,chain2024
+risk,All other causes,edu,No Formal Schooling,1.304,1,0.01,chain2024
+risk,Cardiovascular Diseases,edu,Primary Education (Elementary School),1.162,0.8913,0.04,chain2024
+risk,Coronary Heart Diseases,edu,Primary Education (Elementary School),1.162,0.8913,0.04,chain2024
+risk,Stroke,edu,Primary Education (Elementary School),1.162,0.8913,0.04,chain2024
+risk,Cancer,edu,Primary Education (Elementary School),1.095,0.9333,0.04,chain2024
+risk,COVID-19,edu,Primary Education (Elementary School),1.197,0.871,0.04,chain2024
+risk,Alzheimer’s Disease,edu,Primary Education (Elementary School),1.047,0.9661,0.04,chain2024
+risk,Chronic Lower Respiratory Diseases,edu,Primary Education (Elementary School),1.233,0.8512,0.04,chain2024
+risk,Diabetes,edu,Primary Education (Elementary School),1.233,0.8512,0.04,chain2024
+risk,Drug Overdose,edu,Primary Education (Elementary School),1.27,0.8318,0.04,chain2024
+risk,Motor Vehicle Accident,edu,Primary Education (Elementary School),1.197,0.871,0.04,chain2024
+risk,Fall,edu,Primary Education (Elementary School),1.079,0.9441,0.04,chain2024
+risk,Influenza and Pneumonia,edu,Primary Education (Elementary School),1.18,0.8811,0.04,chain2024
+risk,Kidney Diseases,edu,Primary Education (Elementary School),1.197,0.871,0.04,chain2024
+risk,Suicide,edu,Primary Education (Elementary School),1.145,0.9016,0.04,chain2024
+risk,Liver Diseases,edu,Primary Education (Elementary School),1.233,0.8512,0.04,chain2024
+risk,Septicemia,edu,Primary Education (Elementary School),1.197,0.871,0.04,chain2024
+risk,All other causes,edu,Primary Education (Elementary School),1.162,0.8913,0.04,chain2024
+risk,Cardiovascular Diseases,edu,Secondary Education (High School),1.036,0.7944,0.46,chain2024
+risk,Coronary Heart Diseases,edu,Secondary Education (High School),1.036,0.7944,0.46,chain2024
+risk,Stroke,edu,Secondary Education (High School),1.036,0.7944,0.46,chain2024
+risk,Cancer,edu,Secondary Education (High School),1.022,0.871,0.46,chain2024
+risk,COVID-19,edu,Secondary Education (High School),1.043,0.7586,0.46,chain2024
+risk,Alzheimer’s Disease,edu,Secondary Education (High School),1.011,0.9333,0.46,chain2024
+risk,Chronic Lower Respiratory Diseases,edu,Secondary Education (High School),1.05,0.7245,0.46,chain2024
+risk,Diabetes,edu,Secondary Education (High School),1.05,0.7245,0.46,chain2024
+risk,Drug Overdose,edu,Secondary Education (High School),1.056,0.6919,0.46,chain2024
+risk,Motor Vehicle Accident,edu,Secondary Education (High School),1.043,0.7586,0.46,chain2024
+risk,Fall,edu,Secondary Education (High School),1.018,0.8913,0.46,chain2024
+risk,Influenza and Pneumonia,edu,Secondary Education (High School),1.039,0.7763,0.46,chain2024
+risk,Kidney Diseases,edu,Secondary Education (High School),1.043,0.7586,0.46,chain2024
+risk,Suicide,edu,Secondary Education (High School),1.033,0.8129,0.46,chain2024
+risk,Liver Diseases,edu,Secondary Education (High School),1.05,0.7245,0.46,chain2024
+risk,Septicemia,edu,Secondary Education (High School),1.043,0.7586,0.46,chain2024
+risk,All other causes,edu,Secondary Education (High School),1.036,0.7944,0.46,chain2024
+risk,Cardiovascular Diseases,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9595,0.7357,0.36,chain2024
+risk,Coronary Heart Diseases,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9595,0.7357,0.36,chain2024
+risk,Stroke,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9595,0.7357,0.36,chain2024
+risk,Cancer,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.976,0.8318,0.36,chain2024
+risk,COVID-19,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9511,0.6919,0.36,chain2024
+risk,Alzheimer’s Disease,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9881,0.912,0.36,chain2024
+risk,Chronic Lower Respiratory Diseases,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9426,0.6507,0.36,chain2024
+risk,Diabetes,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9426,0.6507,0.36,chain2024
+risk,Drug Overdose,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9341,0.612,0.36,chain2024
+risk,Motor Vehicle Accident,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9511,0.6919,0.36,chain2024
+risk,Fall,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.98,0.8577,0.36,chain2024
+risk,Influenza and Pneumonia,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9553,0.7135,0.36,chain2024
+risk,Kidney Diseases,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9511,0.6919,0.36,chain2024
+risk,Suicide,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9636,0.7586,0.36,chain2024
+risk,Liver Diseases,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9426,0.6507,0.36,chain2024
+risk,Septicemia,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9511,0.6919,0.36,chain2024
+risk,All other causes,edu,"Tertiary Education (Bachelor's degree, Professional, Occupational, Technical or Vocational program",0.9595,0.7357,0.36,chain2024
+risk,Cardiovascular Diseases,edu,Master's degree,0.9234,0.708,0.1,chain2024
+risk,Coronary Heart Diseases,edu,Master's degree,0.9234,0.708,0.1,chain2024
+risk,Stroke,edu,Master's degree,0.9234,0.708,0.1,chain2024
+risk,Cancer,edu,Master's degree,0.9538,0.8129,0.1,chain2024
+risk,COVID-19,edu,Master's degree,0.9083,0.6608,0.1,chain2024
+risk,Alzheimer’s Disease,edu,Master's degree,0.9768,0.9016,0.1,chain2024
+risk,Chronic Lower Respiratory Diseases,edu,Master's degree,0.8933,0.6167,0.1,chain2024
+risk,Diabetes,edu,Master's degree,0.8933,0.6167,0.1,chain2024
+risk,Drug Overdose,edu,Master's degree,0.8785,0.5755,0.1,chain2024
+risk,Motor Vehicle Accident,edu,Master's degree,0.9083,0.6608,0.1,chain2024
+risk,Fall,edu,Master's degree,0.9614,0.8414,0.1,chain2024
+risk,Influenza and Pneumonia,edu,Master's degree,0.9158,0.684,0.1,chain2024
+risk,Kidney Diseases,edu,Master's degree,0.9083,0.6608,0.1,chain2024
+risk,Suicide,edu,Master's degree,0.9309,0.7329,0.1,chain2024
+risk,Liver Diseases,edu,Master's degree,0.8933,0.6167,0.1,chain2024
+risk,Septicemia,edu,Master's degree,0.9083,0.6608,0.1,chain2024
+risk,All other causes,edu,Master's degree,0.9234,0.708,0.1,chain2024
+risk,Cardiovascular Diseases,edu,Doctoral degree,0.8717,0.6684,0.03,chain2024
+risk,Coronary Heart Diseases,edu,Doctoral degree,0.8717,0.6684,0.03,chain2024
+risk,Stroke,edu,Doctoral degree,0.8717,0.6684,0.03,chain2024
+risk,Cancer,edu,Doctoral degree,0.9214,0.7853,0.03,chain2024
+risk,COVID-19,edu,Doctoral degree,0.8477,0.6167,0.03,chain2024
+risk,Alzheimer’s Disease,edu,Doctoral degree,0.9601,0.8862,0.03,chain2024
+risk,Chronic Lower Respiratory Diseases,edu,Doctoral degree,0.8242,0.5689,0.03,chain2024
+risk,Diabetes,edu,Doctoral degree,0.8242,0.5689,0.03,chain2024
+risk,Drug Overdose,edu,Doctoral degree,0.8012,0.5249,0.03,chain2024
+risk,Motor Vehicle Accident,edu,Doctoral degree,0.8477,0.6167,0.03,chain2024
+risk,Fall,edu,Doctoral degree,0.9341,0.8176,0.03,chain2024
+risk,Influenza and Pneumonia,edu,Doctoral degree,0.8596,0.642,0.03,chain2024
+risk,Kidney Diseases,edu,Doctoral degree,0.8477,0.6167,0.03,chain2024
+risk,Suicide,edu,Doctoral degree,0.8839,0.6959,0.03,chain2024
+risk,Liver Diseases,edu,Doctoral degree,0.8242,0.5689,0.03,chain2024
+risk,Septicemia,edu,Doctoral degree,0.8477,0.6167,0.03,chain2024
+risk,All other causes,edu,Doctoral degree,0.8717,0.6684,0.03,chain2024
+risk,Cardiovascular Diseases,liv,Living with a spouse or partner,0.8985,1,0.6,bundy2023; regidor2020; living2022
+risk,Coronary Heart Diseases,liv,Living with a spouse or partner,0.8985,1,0.6,bundy2023; regidor2020; living2022
+risk,Stroke,liv,Living with a spouse or partner,0.8985,1,0.6,bundy2023; regidor2020; living2022
+risk,Cancer,liv,Living with a spouse or partner,0.9395,1,0.6,bundy2023; regidor2020; living2022
+risk,COVID-19,liv,Living with a spouse or partner,0.8778,1,0.6,bundy2023; regidor2020; living2022
+risk,Alzheimer’s Disease,liv,Living with a spouse or partner,0.9497,1,0.6,bundy2023; regidor2020; living2022
+risk,Chronic Lower Respiratory Diseases,liv,Living with a spouse or partner,0.8571,1,0.6,bundy2023; regidor2020; living2022
+risk,Diabetes,liv,Living with a spouse or partner,0.8571,1,0.6,bundy2023; regidor2020; living2022
+risk,Drug Overdose,liv,Living with a spouse or partner,0.8363,1,0.6,bundy2023; regidor2020; living2022
+risk,Motor Vehicle Accident,liv,Living with a spouse or partner,0.8778,1,0.6,bundy2023; regidor2020; living2022
+risk,Fall,liv,Living with a spouse or partner,0.9497,1,0.6,bundy2023; regidor2020; living2022
+risk,Influenza and Pneumonia,liv,Living with a spouse or partner,0.8882,1,0.6,bundy2023; regidor2020; living2022
+risk,Kidney Diseases,liv,Living with a spouse or partner,0.8778,1,0.6,bundy2023; regidor2020; living2022
+risk,Suicide,liv,Living with a spouse or partner,0.7948,1,0.6,bundy2023; regidor2020; living2022
+risk,Liver Diseases,liv,Living with a spouse or partner,0.8571,1,0.6,bundy2023; regidor2020; living2022
+risk,Septicemia,liv,Living with a spouse or partner,0.8778,1,0.6,bundy2023; regidor2020; living2022
+risk,All other causes,liv,Living with a spouse or partner,0.8985,1,0.6,bundy2023; regidor2020; living2022
+risk,Cardiovascular Diseases,liv,"Single, living with others",1.168,1.3,0.26,bundy2023; regidor2020; living2022
+risk,Coronary Heart Diseases,liv,"Single, living with others",1.168,1.3,0.26,bundy2023; regidor2020; living2022
+risk,Stroke,liv,"Single, living with others",1.168,1.3,0.26,bundy2023; regidor2020; living2022
+risk,Cancer,liv,"Single, living with others",1.1,1.17,0.26,bundy2023; regidor2020; living2022
+risk,COVID-19,liv,"Single, living with others",1.203,1.37,0.26,bundy2023; regidor2020; living2022
+risk,Alzheimer’s Disease,liv,"Single, living with others",1.083,1.14,0.26,bundy2023; regidor2020; living2022
+risk,Chronic Lower Respiratory Diseases,liv,"Single, living with others",1.238,1.444,0.26,bundy2023; regidor2020; living2022
+risk,Diabetes,liv,"Single, living with others",1.238,1.444,0.26,bundy2023; regidor2020; living2022
+risk,Drug Overdose,liv,"Single, living with others",1.273,1.522,0.26,bundy2023; regidor2020; living2022
+risk,Motor Vehicle Accident,liv,"Single, living with others",1.203,1.37,0.26,bundy2023; regidor2020; living2022
+risk,Fall,liv,"Single, living with others",1.083,1.14,0.26,bundy2023; regidor2020; living2022
+risk,Influenza and Pneumonia,liv,"Single, living with others",1.185,1.335,0.26,bundy2023; regidor2020; living2022
+risk,Kidney Diseases,liv,"Single, living with others",1.203,1.37,0.26,bundy2023; regidor2020; living2022
+risk,Suicide,liv,"Single, living with others",1.343,1.69,0.26,bundy2023; regidor2020; living2022
+risk,Liver Diseases,liv,"Single, living with others",1.238,1.444,0.26,bundy2023; regidor2020; living2022
+risk,Septicemia,liv,"Single, living with others",1.203,1.37,0.26,bundy2023; regidor2020; living2022
+risk,All other causes,liv,"Single, living with others",1.168,1.3,0.26,bundy2023; regidor2020; living2022
+risk,Cardiovascular Diseases,liv,"Single, living alone",1.123,1.25,0.14,bundy2023; regidor2020; living2022
+risk,Coronary Heart Diseases,liv,"Single, living alone",1.123,1.25,0.14,bundy2023; regidor2020; living2022
+risk,Stroke,liv,"Single, living alone",1.123,1.25,0.14,bundy2023; regidor2020; living2022
+risk,Cancer,liv,"Single, living alone",1.074,1.143,0.14,bundy2023; regidor2020; living2022
+risk,COVID-19,liv,"Single, living alone",1.147,1.307,0.14,bundy2023; regidor2020; living2022
+risk,Alzheimer’s Disease,liv,"Single, living alone",1.062,1.118,0.14,bundy2023; regidor2020; living2022
+risk,Chronic Lower Respiratory Diseases,liv,"Single, living alone",1.171,1.367,0.14,bundy2023; regidor2020; living2022
+risk,Diabetes,liv,"Single, living alone",1.171,1.367,0.14,bundy2023; regidor2020; living2022
+risk,Drug Overdose,liv,"Single, living alone",1.195,1.429,0.14,bundy2023; regidor2020; living2022
+risk,Motor Vehicle Accident,liv,"Single, living alone",1.147,1.307,0.14,bundy2023; regidor2020; living2022
+risk,Fall,liv,"Single, living alone",1.062,1.118,0.14,bundy2023; regidor2020; living2022
+risk,Influenza and Pneumonia,liv,"Single, living alone",1.135,1.278,0.14,bundy2023; regidor2020; living2022
+risk,Kidney Diseases,liv,"Single, living alone",1.147,1.307,0.14,bundy2023; regidor2020; living2022
+risk,Suicide,liv,"Single, living alone",1.242,1.562,0.14,bundy2023; regidor2020; living2022
+risk,Liver Diseases,liv,"Single, living alone",1.171,1.367,0.14,bundy2023; regidor2020; living2022
+risk,Septicemia,liv,"Single, living alone",1.147,1.307,0.14,bundy2023; regidor2020; living2022
+risk,All other causes,liv,"Single, living alone",1.123,1.25,0.14,bundy2023; regidor2020; living2022
+risk,Cardiovascular Diseases,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Stroke,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Cancer,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,COVID-19,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Diabetes,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,0,1.396,1.5,0,yin2017; kwok2018
+risk,Fall,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Suicide,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Septicemia,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,All other causes,hsd,0,1.434,1.504,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Stroke,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Cancer,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,COVID-19,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Diabetes,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,1,1.396,1.5,0,yin2017; kwok2018
+risk,Fall,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Suicide,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Septicemia,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,All other causes,hsd,1,1.352,1.419,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Stroke,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Cancer,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,COVID-19,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Diabetes,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,2,1.396,1.5,0,yin2017; kwok2018
+risk,Fall,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Suicide,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Septicemia,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,All other causes,hsd,2,1.276,1.338,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Stroke,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Cancer,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,COVID-19,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Diabetes,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,3,1.396,1.5,0,yin2017; kwok2018
+risk,Fall,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Suicide,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Septicemia,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,All other causes,hsd,3,1.204,1.262,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Stroke,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Cancer,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,COVID-19,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Diabetes,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Drug Overdose,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,4,1.396,1.5,0.03,yin2017; kwok2018
+risk,Fall,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Kidney Diseases,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Suicide,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Liver Diseases,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Septicemia,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,All other causes,hsd,4,1.136,1.191,0.03,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Stroke,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Cancer,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,COVID-19,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Diabetes,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Drug Overdose,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,5,1.238,1.33,0.08,yin2017; kwok2018
+risk,Fall,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Kidney Diseases,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Suicide,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Liver Diseases,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Septicemia,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,All other causes,hsd,5,1.071,1.124,0.08,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Stroke,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Cancer,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,COVID-19,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Diabetes,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Drug Overdose,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,6,1.07,1.15,0.22,yin2017; kwok2018
+risk,Fall,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Kidney Diseases,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Suicide,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Liver Diseases,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Septicemia,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,All other causes,hsd,6,1.011,1.06,0.22,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Stroke,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Cancer,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,COVID-19,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Diabetes,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Drug Overdose,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,7,0.9308,1,0.31,yin2017; kwok2018
+risk,Fall,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Kidney Diseases,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Suicide,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Liver Diseases,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Septicemia,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,All other causes,hsd,7,0.9534,1,0.31,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Stroke,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Cancer,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,COVID-19,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Diabetes,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Drug Overdose,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,8,0.9308,1,0.27,yin2017; kwok2018
+risk,Fall,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Kidney Diseases,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Suicide,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Liver Diseases,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Septicemia,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,All other causes,hsd,8,0.9534,1,0.27,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Stroke,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Cancer,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,COVID-19,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Diabetes,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Drug Overdose,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,9,0.9308,1,0.06,yin2017; kwok2018
+risk,Fall,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Kidney Diseases,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Suicide,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Liver Diseases,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Septicemia,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,All other causes,hsd,9,1.087,1.14,0.06,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Stroke,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Cancer,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,COVID-19,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Diabetes,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Drug Overdose,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,10,0.9308,1,0.02,yin2017; kwok2018
+risk,Fall,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Kidney Diseases,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Suicide,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Liver Diseases,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Septicemia,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,All other causes,hsd,10,1.239,1.3,0.02,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Stroke,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Cancer,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,COVID-19,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Diabetes,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Drug Overdose,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,11,0.9308,1,0.005,yin2017; kwok2018
+risk,Fall,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Kidney Diseases,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Suicide,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Liver Diseases,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Septicemia,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,All other causes,hsd,11,1.402,1.47,0.005,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Stroke,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Cancer,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,COVID-19,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Diabetes,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Drug Overdose,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,12,0.9308,1,0.005,yin2017; kwok2018
+risk,Fall,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Kidney Diseases,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Suicide,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Liver Diseases,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Septicemia,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,All other causes,hsd,12,1.583,1.66,0.005,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Stroke,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Cancer,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,COVID-19,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Diabetes,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,13,0.9308,1,0,yin2017; kwok2018
+risk,Fall,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Suicide,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Septicemia,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,All other causes,hsd,13,1.583,1.66,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Stroke,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Cancer,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,COVID-19,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Diabetes,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,14,0.9308,1,0,yin2017; kwok2018
+risk,Fall,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Suicide,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Septicemia,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,All other causes,hsd,14,1.583,1.66,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Stroke,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Cancer,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,COVID-19,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Diabetes,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,15,0.9308,1,0,yin2017; kwok2018
+risk,Fall,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Suicide,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Septicemia,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,All other causes,hsd,15,1.583,1.66,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Stroke,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Cancer,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,COVID-19,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Diabetes,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,16,0.9308,1,0,yin2017; kwok2018
+risk,Fall,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Suicide,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Septicemia,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,All other causes,hsd,16,1.583,1.66,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Stroke,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Cancer,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,COVID-19,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Diabetes,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,17,0.9308,1,0,yin2017; kwok2018
+risk,Fall,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Suicide,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Septicemia,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,All other causes,hsd,17,1.583,1.66,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Stroke,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Cancer,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,COVID-19,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Diabetes,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,18,0.9308,1,0,yin2017; kwok2018
+risk,Fall,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Suicide,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Septicemia,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,All other causes,hsd,18,1.583,1.66,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Stroke,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Cancer,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,COVID-19,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Diabetes,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,19,0.9308,1,0,yin2017; kwok2018
+risk,Fall,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Suicide,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Septicemia,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,All other causes,hsd,19,1.583,1.66,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Stroke,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Cancer,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,COVID-19,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Diabetes,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,20,0.9308,1,0,yin2017; kwok2018
+risk,Fall,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Suicide,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Septicemia,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,All other causes,hsd,20,1.583,1.66,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Stroke,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Cancer,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,COVID-19,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Diabetes,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,21,0.9308,1,0,yin2017; kwok2018
+risk,Fall,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Suicide,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Septicemia,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,All other causes,hsd,21,1.583,1.66,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Stroke,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Cancer,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,COVID-19,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Diabetes,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,22,0.9308,1,0,yin2017; kwok2018
+risk,Fall,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Suicide,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Septicemia,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,All other causes,hsd,22,1.583,1.66,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Stroke,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Cancer,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,COVID-19,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Diabetes,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,23,0.9308,1,0,yin2017; kwok2018
+risk,Fall,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Suicide,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Septicemia,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,All other causes,hsd,23,1.583,1.66,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Coronary Heart Diseases,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Stroke,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Cancer,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,COVID-19,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Alzheimer’s Disease,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Chronic Lower Respiratory Diseases,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Diabetes,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Drug Overdose,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Motor Vehicle Accident,hsd,24,0.9308,1,0,yin2017; kwok2018
+risk,Fall,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Influenza and Pneumonia,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Kidney Diseases,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Suicide,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Liver Diseases,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Septicemia,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,All other causes,hsd,24,1.583,1.66,0,yin2017; kwok2018
+risk,Cardiovascular Diseases,sys,Normal (SBP <120 mmHG),0.7579,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Coronary Heart Diseases,sys,Normal (SBP <120 mmHG),0.7901,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Stroke,sys,Normal (SBP <120 mmHG),0.6988,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Cancer,sys,Normal (SBP <120 mmHG),1,1,0.42,whelton2017; cohort2021; lewington2002
+risk,COVID-19,sys,Normal (SBP <120 mmHG),1,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Alzheimer’s Disease,sys,Normal (SBP <120 mmHG),1,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Chronic Lower Respiratory Diseases,sys,Normal (SBP <120 mmHG),1,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Diabetes,sys,Normal (SBP <120 mmHG),0.8905,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Drug Overdose,sys,Normal (SBP <120 mmHG),1,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Motor Vehicle Accident,sys,Normal (SBP <120 mmHG),1,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Fall,sys,Normal (SBP <120 mmHG),1,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Influenza and Pneumonia,sys,Normal (SBP <120 mmHG),1,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Kidney Diseases,sys,Normal (SBP <120 mmHG),0.7579,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Suicide,sys,Normal (SBP <120 mmHG),1,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Liver Diseases,sys,Normal (SBP <120 mmHG),1,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Septicemia,sys,Normal (SBP <120 mmHG),1,1,0.42,whelton2017; cohort2021; lewington2002
+risk,All other causes,sys,Normal (SBP <120 mmHG),0.9592,1,0.42,whelton2017; cohort2021; lewington2002
+risk,Cardiovascular Diseases,sys,Elevated (SBP 120-129 mmHG),0.8715,1.15,0.13,whelton2017; cohort2021; lewington2002
+risk,Coronary Heart Diseases,sys,Elevated (SBP 120-129 mmHG),0.885,1.12,0.13,whelton2017; cohort2021; lewington2002
+risk,Stroke,sys,Elevated (SBP 120-129 mmHG),0.8386,1.2,0.13,whelton2017; cohort2021; lewington2002
+risk,Cancer,sys,Elevated (SBP 120-129 mmHG),1,1,0.13,whelton2017; cohort2021; lewington2002
+risk,COVID-19,sys,Elevated (SBP 120-129 mmHG),1,1,0.13,whelton2017; cohort2021; lewington2002
+risk,Alzheimer’s Disease,sys,Elevated (SBP 120-129 mmHG),1,1,0.13,whelton2017; cohort2021; lewington2002
+risk,Chronic Lower Respiratory Diseases,sys,Elevated (SBP 120-129 mmHG),1,1,0.13,whelton2017; cohort2021; lewington2002
+risk,Diabetes,sys,Elevated (SBP 120-129 mmHG),0.9795,1.1,0.13,whelton2017; cohort2021; lewington2002
+risk,Drug Overdose,sys,Elevated (SBP 120-129 mmHG),1,1,0.13,whelton2017; cohort2021; lewington2002
+risk,Motor Vehicle Accident,sys,Elevated (SBP 120-129 mmHG),1,1,0.13,whelton2017; cohort2021; lewington2002
+risk,Fall,sys,Elevated (SBP 120-129 mmHG),1,1,0.13,whelton2017; cohort2021; lewington2002
+risk,Influenza and Pneumonia,sys,Elevated (SBP 120-129 mmHG),1,1,0.13,whelton2017; cohort2021; lewington2002
+risk,Kidney Diseases,sys,Elevated (SBP 120-129 mmHG),0.8715,1.15,0.13,whelton2017; cohort2021; lewington2002
+risk,Suicide,sys,Elevated (SBP 120-129 mmHG),1,1,0.13,whelton2017; cohort2021; lewington2002
+risk,Liver Diseases,sys,Elevated (SBP 120-129 mmHG),1,1,0.13,whelton2017; cohort2021; lewington2002
+risk,Septicemia,sys,Elevated (SBP 120-129 mmHG),1,1,0.13,whelton2017; cohort2021; lewington2002
+risk,All other causes,sys,Elevated (SBP 120-129 mmHG),0.9592,1,0.13,whelton2017; cohort2021; lewington2002
+risk,Cardiovascular Diseases,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1.061,1.4,0.25,whelton2017; cohort2021; lewington2002
+risk,Coronary Heart Diseases,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1.075,1.36,0.25,whelton2017; cohort2021; lewington2002
+risk,Stroke,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1.048,1.5,0.25,whelton2017; cohort2021; lewington2002
+risk,Cancer,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1,1,0.25,whelton2017; cohort2021; lewington2002
+risk,COVID-19,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1,1,0.25,whelton2017; cohort2021; lewington2002
+risk,Alzheimer’s Disease,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1,1,0.25,whelton2017; cohort2021; lewington2002
+risk,Chronic Lower Respiratory Diseases,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1,1,0.25,whelton2017; cohort2021; lewington2002
+risk,Diabetes,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1.069,1.2,0.25,whelton2017; cohort2021; lewington2002
+risk,Drug Overdose,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1,1,0.25,whelton2017; cohort2021; lewington2002
+risk,Motor Vehicle Accident,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1,1,0.25,whelton2017; cohort2021; lewington2002
+risk,Fall,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1,1,0.25,whelton2017; cohort2021; lewington2002
+risk,Influenza and Pneumonia,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1,1,0.25,whelton2017; cohort2021; lewington2002
+risk,Kidney Diseases,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1.061,1.4,0.25,whelton2017; cohort2021; lewington2002
+risk,Suicide,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1,1,0.25,whelton2017; cohort2021; lewington2002
+risk,Liver Diseases,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1,1,0.25,whelton2017; cohort2021; lewington2002
+risk,Septicemia,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1,1,0.25,whelton2017; cohort2021; lewington2002
+risk,All other causes,sys,High Blood Pressure Stage 1 (SBP 130-140 mmHG),1.007,1.05,0.25,whelton2017; cohort2021; lewington2002
+risk,Cardiovascular Diseases,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1.516,2,0.2,whelton2017; cohort2021; lewington2002
+risk,Coronary Heart Diseases,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1.422,1.8,0.2,whelton2017; cohort2021; lewington2002
+risk,Stroke,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1.677,2.4,0.2,whelton2017; cohort2021; lewington2002
+risk,Cancer,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1,1,0.2,whelton2017; cohort2021; lewington2002
+risk,COVID-19,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1,1,0.2,whelton2017; cohort2021; lewington2002
+risk,Alzheimer’s Disease,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1,1,0.2,whelton2017; cohort2021; lewington2002
+risk,Chronic Lower Respiratory Diseases,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1,1,0.2,whelton2017; cohort2021; lewington2002
+risk,Diabetes,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1.158,1.3,0.2,whelton2017; cohort2021; lewington2002
+risk,Drug Overdose,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1,1,0.2,whelton2017; cohort2021; lewington2002
+risk,Motor Vehicle Accident,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1,1,0.2,whelton2017; cohort2021; lewington2002
+risk,Fall,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1,1,0.2,whelton2017; cohort2021; lewington2002
+risk,Influenza and Pneumonia,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1,1,0.2,whelton2017; cohort2021; lewington2002
+risk,Kidney Diseases,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1.516,2,0.2,whelton2017; cohort2021; lewington2002
+risk,Suicide,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1,1,0.2,whelton2017; cohort2021; lewington2002
+risk,Liver Diseases,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1,1,0.2,whelton2017; cohort2021; lewington2002
+risk,Septicemia,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1,1,0.2,whelton2017; cohort2021; lewington2002
+risk,All other causes,sys,High Blood Pressure Stage 2 (SBP >140 mmHG),1.103,1.15,0.2,whelton2017; cohort2021; lewington2002
+risk,Cardiovascular Diseases,bmi,Underweight (<18.5),0.9076,1.124,0.016,bhaskaran2018
+risk,Coronary Heart Diseases,bmi,Underweight (<18.5),0.9076,1.124,0.016,bhaskaran2018
+risk,Stroke,bmi,Underweight (<18.5),1.023,1.124,0.016,bhaskaran2018
+risk,Cancer,bmi,Underweight (<18.5),0.8944,1.054,0.016,bhaskaran2018
+risk,COVID-19,bmi,Underweight (<18.5),1.884,1.887,0.016,bhaskaran2018
+risk,Alzheimer’s Disease,bmi,Underweight (<18.5),1.779,1.471,0.016,bhaskaran2018
+risk,Chronic Lower Respiratory Diseases,bmi,Underweight (<18.5),1.884,1.887,0.016,bhaskaran2018
+risk,Diabetes,bmi,Underweight (<18.5),1.229,2.064,0.016,bhaskaran2018
+risk,Drug Overdose,bmi,Underweight (<18.5),1,1,0.016,bhaskaran2018
+risk,Motor Vehicle Accident,bmi,Underweight (<18.5),1,1,0.016,bhaskaran2018
+risk,Fall,bmi,Underweight (<18.5),1.566,1.408,0.016,bhaskaran2018
+risk,Influenza and Pneumonia,bmi,Underweight (<18.5),1.884,1.887,0.016,bhaskaran2018
+risk,Kidney Diseases,bmi,Underweight (<18.5),0.8623,1.19,0.016,bhaskaran2018
+risk,Suicide,bmi,Underweight (<18.5),1.356,1.149,0.016,bhaskaran2018
+risk,Liver Diseases,bmi,Underweight (<18.5),0.8247,1.333,0.016,bhaskaran2018
+risk,Septicemia,bmi,Underweight (<18.5),1.104,1.235,0.016,bhaskaran2018
+risk,All other causes,bmi,Underweight (<18.5),1.104,1.235,0.016,bhaskaran2018
+risk,Cardiovascular Diseases,bmi,Normal Weight (18.5-24.9),0.8078,1,0.27,bhaskaran2018
+risk,Coronary Heart Diseases,bmi,Normal Weight (18.5-24.9),0.8078,1,0.27,bhaskaran2018
+risk,Stroke,bmi,Normal Weight (18.5-24.9),0.9104,1,0.27,bhaskaran2018
+risk,Cancer,bmi,Normal Weight (18.5-24.9),0.8484,1,0.27,bhaskaran2018
+risk,COVID-19,bmi,Normal Weight (18.5-24.9),0.9984,1,0.27,bhaskaran2018
+risk,Alzheimer’s Disease,bmi,Normal Weight (18.5-24.9),1.21,1,0.27,bhaskaran2018
+risk,Chronic Lower Respiratory Diseases,bmi,Normal Weight (18.5-24.9),0.9984,1,0.27,bhaskaran2018
+risk,Diabetes,bmi,Normal Weight (18.5-24.9),0.5954,1,0.27,bhaskaran2018
+risk,Drug Overdose,bmi,Normal Weight (18.5-24.9),1,1,0.27,bhaskaran2018
+risk,Motor Vehicle Accident,bmi,Normal Weight (18.5-24.9),1,1,0.27,bhaskaran2018
+risk,Fall,bmi,Normal Weight (18.5-24.9),1.112,1,0.27,bhaskaran2018
+risk,Influenza and Pneumonia,bmi,Normal Weight (18.5-24.9),0.9984,1,0.27,bhaskaran2018
+risk,Kidney Diseases,bmi,Normal Weight (18.5-24.9),0.7244,1,0.27,bhaskaran2018
+risk,Suicide,bmi,Normal Weight (18.5-24.9),1.18,1,0.27,bhaskaran2018
+risk,Liver Diseases,bmi,Normal Weight (18.5-24.9),0.6185,1,0.27,bhaskaran2018
+risk,Septicemia,bmi,Normal Weight (18.5-24.9),0.8939,1,0.27,bhaskaran2018
+risk,All other causes,bmi,Normal Weight (18.5-24.9),0.8939,1,0.27,bhaskaran2018
+risk,Cardiovascular Diseases,bmi,Overweight (25-29.9),0.8655,1.071,0.311,bhaskaran2018
+risk,Coronary Heart Diseases,bmi,Overweight (25-29.9),0.8655,1.071,0.311,bhaskaran2018
+risk,Stroke,bmi,Overweight (25-29.9),0.921,1.012,0.311,bhaskaran2018
+risk,Cancer,bmi,Overweight (25-29.9),0.9587,1.13,0.311,bhaskaran2018
+risk,COVID-19,bmi,Overweight (25-29.9),0.8126,0.8139,0.311,bhaskaran2018
+risk,Alzheimer’s Disease,bmi,Overweight (25-29.9),0.9178,0.7588,0.311,bhaskaran2018
+risk,Chronic Lower Respiratory Diseases,bmi,Overweight (25-29.9),0.8126,0.8139,0.311,bhaskaran2018
+risk,Diabetes,bmi,Overweight (25-29.9),0.8454,1.42,0.311,bhaskaran2018
+risk,Drug Overdose,bmi,Overweight (25-29.9),1,1,0.311,bhaskaran2018
+risk,Motor Vehicle Accident,bmi,Overweight (25-29.9),1,1,0.311,bhaskaran2018
+risk,Fall,bmi,Overweight (25-29.9),0.8299,0.7464,0.311,bhaskaran2018
+risk,Influenza and Pneumonia,bmi,Overweight (25-29.9),0.8126,0.8139,0.311,bhaskaran2018
+risk,Kidney Diseases,bmi,Overweight (25-29.9),0.7994,1.104,0.311,bhaskaran2018
+risk,Suicide,bmi,Overweight (25-29.9),1.027,0.87,0.311,bhaskaran2018
+risk,Liver Diseases,bmi,Overweight (25-29.9),0.8344,1.349,0.311,bhaskaran2018
+risk,Septicemia,bmi,Overweight (25-29.9),0.885,0.99,0.311,bhaskaran2018
+risk,All other causes,bmi,Overweight (25-29.9),0.885,0.99,0.311,bhaskaran2018
+risk,Cardiovascular Diseases,bmi,Obese (>30),1.236,1.53,0.403,bhaskaran2018
+risk,Coronary Heart Diseases,bmi,Obese (>30),1.236,1.53,0.403,bhaskaran2018
+risk,Stroke,bmi,Obese (>30),1.12,1.23,0.403,bhaskaran2018
+risk,Cancer,bmi,Obese (>30),1.138,1.341,0.403,bhaskaran2018
+risk,COVID-19,bmi,Obese (>30),1.111,1.112,0.403,bhaskaran2018
+risk,Alzheimer’s Disease,bmi,Obese (>30),0.8922,0.7376,0.403,bhaskaran2018
+risk,Chronic Lower Respiratory Diseases,bmi,Obese (>30),1.111,1.112,0.403,bhaskaran2018
+risk,Diabetes,bmi,Obese (>30),1.381,2.32,0.403,bhaskaran2018
+risk,Drug Overdose,bmi,Obese (>30),1,1,0.403,bhaskaran2018
+risk,Motor Vehicle Accident,bmi,Obese (>30),1,1,0.403,bhaskaran2018
+risk,Fall,bmi,Obese (>30),1.034,0.9298,0.403,bhaskaran2018
+risk,Influenza and Pneumonia,bmi,Obese (>30),1.111,1.112,0.403,bhaskaran2018
+risk,Kidney Diseases,bmi,Obese (>30),1.345,1.857,0.403,bhaskaran2018
+risk,Suicide,bmi,Obese (>30),0.8447,0.7159,0.403,bhaskaran2018
+risk,Liver Diseases,bmi,Obese (>30),1.39,2.248,0.403,bhaskaran2018
+risk,Septicemia,bmi,Obese (>30),1.156,1.293,0.403,bhaskaran2018
+risk,All other causes,bmi,Obese (>30),1.156,1.293,0.403,bhaskaran2018
+risk,Cardiovascular Diseases,hbc,Yes,1.143,1.2,0.25,psc2007
+risk,Coronary Heart Diseases,hbc,Yes,1.209,1.3,0.25,psc2007
+risk,Stroke,hbc,Yes,1.037,1.05,0.25,psc2007
+risk,Cancer,hbc,Yes,1,1,0.25,psc2007
+risk,COVID-19,hbc,Yes,1,1,0.25,psc2007
+risk,Alzheimer’s Disease,hbc,Yes,1,1,0.25,psc2007
+risk,Chronic Lower Respiratory Diseases,hbc,Yes,1,1,0.25,psc2007
+risk,Diabetes,hbc,Yes,1,1,0.25,psc2007
+risk,Drug Overdose,hbc,Yes,1,1,0.25,psc2007
+risk,Motor Vehicle Accident,hbc,Yes,1,1,0.25,psc2007
+risk,Fall,hbc,Yes,1,1,0.25,psc2007
+risk,Influenza and Pneumonia,hbc,Yes,1,1,0.25,psc2007
+risk,Kidney Diseases,hbc,Yes,1,1,0.25,psc2007
+risk,Suicide,hbc,Yes,1,1,0.25,psc2007
+risk,Liver Diseases,hbc,Yes,1,1,0.25,psc2007
+risk,Septicemia,hbc,Yes,1,1,0.25,psc2007
+risk,All other causes,hbc,Yes,1,1,0.25,psc2007
+risk,Cardiovascular Diseases,hbc,No,0.9524,1,0.75,psc2007
+risk,Coronary Heart Diseases,hbc,No,0.9302,1,0.75,psc2007
+risk,Stroke,hbc,No,0.9877,1,0.75,psc2007
+risk,Cancer,hbc,No,1,1,0.75,psc2007
+risk,COVID-19,hbc,No,1,1,0.75,psc2007
+risk,Alzheimer’s Disease,hbc,No,1,1,0.75,psc2007
+risk,Chronic Lower Respiratory Diseases,hbc,No,1,1,0.75,psc2007
+risk,Diabetes,hbc,No,1,1,0.75,psc2007
+risk,Drug Overdose,hbc,No,1,1,0.75,psc2007
+risk,Motor Vehicle Accident,hbc,No,1,1,0.75,psc2007
+risk,Fall,hbc,No,1,1,0.75,psc2007
+risk,Influenza and Pneumonia,hbc,No,1,1,0.75,psc2007
+risk,Kidney Diseases,hbc,No,1,1,0.75,psc2007
+risk,Suicide,hbc,No,1,1,0.75,psc2007
+risk,Liver Diseases,hbc,No,1,1,0.75,psc2007
+risk,Septicemia,hbc,No,1,1,0.75,psc2007
+risk,All other causes,hbc,No,1,1,0.75,psc2007
+risk,Cardiovascular Diseases,cvd,Yes,2.5,3,0.1,erfc2015
+risk,Coronary Heart Diseases,cvd,Yes,2.5,3,0.1,erfc2015
+risk,Stroke,cvd,Yes,2.5,3,0.1,erfc2015
+risk,Cancer,cvd,Yes,1.089,1.1,0.1,erfc2015
+risk,COVID-19,cvd,Yes,1.346,1.4,0.1,erfc2015
+risk,Alzheimer’s Disease,cvd,Yes,1.176,1.2,0.1,erfc2015
+risk,Chronic Lower Respiratory Diseases,cvd,Yes,1.262,1.3,0.1,erfc2015
+risk,Diabetes,cvd,Yes,1.429,1.5,0.1,erfc2015
+risk,Drug Overdose,cvd,Yes,1,1,0.1,erfc2015
+risk,Motor Vehicle Accident,cvd,Yes,1,1,0.1,erfc2015
+risk,Fall,cvd,Yes,1.089,1.1,0.1,erfc2015
+risk,Influenza and Pneumonia,cvd,Yes,1.346,1.4,0.1,erfc2015
+risk,Kidney Diseases,cvd,Yes,1.509,1.6,0.1,erfc2015
+risk,Suicide,cvd,Yes,1,1,0.1,erfc2015
+risk,Liver Diseases,cvd,Yes,1.089,1.1,0.1,erfc2015
+risk,Septicemia,cvd,Yes,1.346,1.4,0.1,erfc2015
+risk,All other causes,cvd,Yes,1.262,1.3,0.1,erfc2015
+risk,Cardiovascular Diseases,cvd,No,0.8333,1,0.9,erfc2015
+risk,Coronary Heart Diseases,cvd,No,0.8333,1,0.9,erfc2015
+risk,Stroke,cvd,No,0.8333,1,0.9,erfc2015
+risk,Cancer,cvd,No,0.9901,1,0.9,erfc2015
+risk,COVID-19,cvd,No,0.9615,1,0.9,erfc2015
+risk,Alzheimer’s Disease,cvd,No,0.9804,1,0.9,erfc2015
+risk,Chronic Lower Respiratory Diseases,cvd,No,0.9709,1,0.9,erfc2015
+risk,Diabetes,cvd,No,0.9524,1,0.9,erfc2015
+risk,Drug Overdose,cvd,No,1,1,0.9,erfc2015
+risk,Motor Vehicle Accident,cvd,No,1,1,0.9,erfc2015
+risk,Fall,cvd,No,0.9901,1,0.9,erfc2015
+risk,Influenza and Pneumonia,cvd,No,0.9615,1,0.9,erfc2015
+risk,Kidney Diseases,cvd,No,0.9434,1,0.9,erfc2015
+risk,Suicide,cvd,No,1,1,0.9,erfc2015
+risk,Liver Diseases,cvd,No,0.9901,1,0.9,erfc2015
+risk,Septicemia,cvd,No,0.9615,1,0.9,erfc2015
+risk,All other causes,cvd,No,0.9709,1,0.9,erfc2015
+risk,Cardiovascular Diseases,copd,Yes,1.453,1.5,0.065,review; own-disease
+risk,Coronary Heart Diseases,copd,Yes,1.453,1.5,0.065,review; own-disease
+risk,Stroke,copd,Yes,1.275,1.3,0.065,review; own-disease
+risk,Cancer,copd,Yes,1.54,1.6,0.065,review; own-disease
+risk,COVID-19,copd,Yes,1.711,1.8,0.065,review; own-disease
+risk,Alzheimer’s Disease,copd,Yes,1,1,0.065,review; own-disease
+risk,Chronic Lower Respiratory Diseases,copd,Yes,10.4,30,0.065,review; own-disease
+risk,Diabetes,copd,Yes,1.185,1.2,0.065,review; own-disease
+risk,Drug Overdose,copd,Yes,1,1,0.065,review; own-disease
+risk,Motor Vehicle Accident,copd,Yes,1,1,0.065,review; own-disease
+risk,Fall,copd,Yes,1.275,1.3,0.065,review; own-disease
+risk,Influenza and Pneumonia,copd,Yes,2.278,2.5,0.065,review; own-disease
+risk,Kidney Diseases,copd,Yes,1.203,1.22,0.065,review; own-disease
+risk,Suicide,copd,Yes,1.185,1.2,0.065,review; own-disease
+risk,Liver Diseases,copd,Yes,1,1,0.065,review; own-disease
+risk,Septicemia,copd,Yes,1.453,1.5,0.065,review; own-disease
+risk,All other causes,copd,Yes,1.275,1.3,0.065,review; own-disease
+risk,Cardiovascular Diseases,copd,No,0.9685,1,0.935,review; own-disease
+risk,Coronary Heart Diseases,copd,No,0.9685,1,0.935,review; own-disease
+risk,Stroke,copd,No,0.9809,1,0.935,review; own-disease
+risk,Cancer,copd,No,0.9625,1,0.935,review; own-disease
+risk,COVID-19,copd,No,0.9506,1,0.935,review; own-disease
+risk,Alzheimer’s Disease,copd,No,1,1,0.935,review; own-disease
+risk,Chronic Lower Respiratory Diseases,copd,No,0.3466,1,0.935,review; own-disease
+risk,Diabetes,copd,No,0.9872,1,0.935,review; own-disease
+risk,Drug Overdose,copd,No,1,1,0.935,review; own-disease
+risk,Motor Vehicle Accident,copd,No,1,1,0.935,review; own-disease
+risk,Fall,copd,No,0.9809,1,0.935,review; own-disease
+risk,Influenza and Pneumonia,copd,No,0.9112,1,0.935,review; own-disease
+risk,Kidney Diseases,copd,No,0.9859,1,0.935,review; own-disease
+risk,Suicide,copd,No,0.9872,1,0.935,review; own-disease
+risk,Liver Diseases,copd,No,1,1,0.935,review; own-disease
+risk,Septicemia,copd,No,0.9685,1,0.935,review; own-disease
+risk,All other causes,copd,No,0.9809,1,0.935,review; own-disease
+risk,Cardiovascular Diseases,dia,Yes,2.003,2.32,0.12,erfc2011; own-disease
+risk,Coronary Heart Diseases,dia,Yes,2.003,2.32,0.12,erfc2011; own-disease
+risk,Stroke,dia,Yes,2.003,2.32,0.12,erfc2011; own-disease
+risk,Cancer,dia,Yes,1.214,1.25,0.12,erfc2011; own-disease
+risk,COVID-19,dia,Yes,1.568,1.7,0.12,erfc2011; own-disease
+risk,Alzheimer’s Disease,dia,Yes,1.415,1.5,0.12,erfc2011; own-disease
+risk,Chronic Lower Respiratory Diseases,dia,Yes,1.23,1.27,0.12,erfc2011; own-disease
+risk,Diabetes,dia,Yes,7.042,40,0.12,erfc2011; own-disease
+risk,Drug Overdose,dia,Yes,1.172,1.2,0.12,erfc2011; own-disease
+risk,Motor Vehicle Accident,dia,Yes,1.172,1.2,0.12,erfc2011; own-disease
+risk,Fall,dia,Yes,1.336,1.4,0.12,erfc2011; own-disease
+risk,Influenza and Pneumonia,dia,Yes,1.568,1.7,0.12,erfc2011; own-disease
+risk,Kidney Diseases,dia,Yes,2.419,3,0.12,erfc2011; own-disease
+risk,Suicide,dia,Yes,1.415,1.5,0.12,erfc2011; own-disease
+risk,Liver Diseases,dia,Yes,1.99,2.3,0.12,erfc2011; own-disease
+risk,Septicemia,dia,Yes,2.055,2.4,0.12,erfc2011; own-disease
+risk,All other causes,dia,Yes,1.568,1.7,0.12,erfc2011; own-disease
+risk,Cardiovascular Diseases,dia,No,0.8633,1,0.88,erfc2011; own-disease
+risk,Coronary Heart Diseases,dia,No,0.8633,1,0.88,erfc2011; own-disease
+risk,Stroke,dia,No,0.8633,1,0.88,erfc2011; own-disease
+risk,Cancer,dia,No,0.9709,1,0.88,erfc2011; own-disease
+risk,COVID-19,dia,No,0.9225,1,0.88,erfc2011; own-disease
+risk,Alzheimer’s Disease,dia,No,0.9434,1,0.88,erfc2011; own-disease
+risk,Chronic Lower Respiratory Diseases,dia,No,0.9686,1,0.88,erfc2011; own-disease
+risk,Diabetes,dia,No,0.1761,1,0.88,erfc2011; own-disease
+risk,Drug Overdose,dia,No,0.9766,1,0.88,erfc2011; own-disease
+risk,Motor Vehicle Accident,dia,No,0.9766,1,0.88,erfc2011; own-disease
+risk,Fall,dia,No,0.9542,1,0.88,erfc2011; own-disease
+risk,Influenza and Pneumonia,dia,No,0.9225,1,0.88,erfc2011; own-disease
+risk,Kidney Diseases,dia,No,0.8065,1,0.88,erfc2011; own-disease
+risk,Suicide,dia,No,0.9434,1,0.88,erfc2011; own-disease
+risk,Liver Diseases,dia,No,0.8651,1,0.88,erfc2011; own-disease
+risk,Septicemia,dia,No,0.8562,1,0.88,erfc2011; own-disease
+risk,All other causes,dia,No,0.9225,1,0.88,erfc2011; own-disease
+risk,Cardiovascular Diseases,dep,Yes,1.397,1.45,0.085,depression2025; depcvd2026
+risk,Coronary Heart Diseases,dep,Yes,1.397,1.45,0.085,depression2025; depcvd2026
+risk,Stroke,dep,Yes,1.397,1.45,0.085,depression2025; depcvd2026
+risk,Cancer,dep,Yes,1.18,1.2,0.085,depression2025; depcvd2026
+risk,COVID-19,dep,Yes,1.354,1.4,0.085,depression2025; depcvd2026
+risk,Alzheimer’s Disease,dep,Yes,1.268,1.3,0.085,depression2025; depcvd2026
+risk,Chronic Lower Respiratory Diseases,dep,Yes,1.354,1.4,0.085,depression2025; depcvd2026
+risk,Diabetes,dep,Yes,1.439,1.5,0.085,depression2025; depcvd2026
+risk,Drug Overdose,dep,Yes,2.217,2.5,0.085,depression2025; depcvd2026
+risk,Motor Vehicle Accident,dep,Yes,1.354,1.4,0.085,depression2025; depcvd2026
+risk,Fall,dep,Yes,1.354,1.4,0.085,depression2025; depcvd2026
+risk,Influenza and Pneumonia,dep,Yes,1.354,1.4,0.085,depression2025; depcvd2026
+risk,Kidney Diseases,dep,Yes,1.354,1.4,0.085,depression2025; depcvd2026
+risk,Suicide,dep,Yes,5.633,9.89,0.085,depression2025; depcvd2026
+risk,Liver Diseases,dep,Yes,1.354,1.4,0.085,depression2025; depcvd2026
+risk,Septicemia,dep,Yes,1.354,1.4,0.085,depression2025; depcvd2026
+risk,All other causes,dep,Yes,1.354,1.4,0.085,depression2025; depcvd2026
+risk,Cardiovascular Diseases,dep,No,0.9632,1,0.915,depression2025; depcvd2026
+risk,Coronary Heart Diseases,dep,No,0.9632,1,0.915,depression2025; depcvd2026
+risk,Stroke,dep,No,0.9632,1,0.915,depression2025; depcvd2026
+risk,Cancer,dep,No,0.9833,1,0.915,depression2025; depcvd2026
+risk,COVID-19,dep,No,0.9671,1,0.915,depression2025; depcvd2026
+risk,Alzheimer’s Disease,dep,No,0.9751,1,0.915,depression2025; depcvd2026
+risk,Chronic Lower Respiratory Diseases,dep,No,0.9671,1,0.915,depression2025; depcvd2026
+risk,Diabetes,dep,No,0.9592,1,0.915,depression2025; depcvd2026
+risk,Drug Overdose,dep,No,0.8869,1,0.915,depression2025; depcvd2026
+risk,Motor Vehicle Accident,dep,No,0.9671,1,0.915,depression2025; depcvd2026
+risk,Fall,dep,No,0.9671,1,0.915,depression2025; depcvd2026
+risk,Influenza and Pneumonia,dep,No,0.9671,1,0.915,depression2025; depcvd2026
+risk,Kidney Diseases,dep,No,0.9671,1,0.915,depression2025; depcvd2026
+risk,Suicide,dep,No,0.5696,1,0.915,depression2025; depcvd2026
+risk,Liver Diseases,dep,No,0.9671,1,0.915,depression2025; depcvd2026
+risk,Septicemia,dep,No,0.9671,1,0.915,depression2025; depcvd2026
+risk,All other causes,dep,No,0.9671,1,0.915,depression2025; depcvd2026
+risk,Cardiovascular Diseases,can,Yes,1.922,2.02,0.05,"original, trimmed; own-disease"
+risk,Coronary Heart Diseases,can,Yes,1.922,2.02,0.05,"original, trimmed; own-disease"
+risk,Stroke,can,Yes,1.757,1.83,0.05,"original, trimmed; own-disease"
+risk,Cancer,can,Yes,4.8,6,0.05,"original, trimmed; own-disease"
+risk,COVID-19,can,Yes,2.367,2.55,0.05,"original, trimmed; own-disease"
+risk,Alzheimer’s Disease,can,Yes,1,1,0.05,"original, trimmed; own-disease"
+risk,Chronic Lower Respiratory Diseases,can,Yes,2.399,2.59,0.05,"original, trimmed; own-disease"
+risk,Diabetes,can,Yes,1.704,1.77,0.05,"original, trimmed; own-disease"
+risk,Drug Overdose,can,Yes,1.095,1.1,0.05,"original, trimmed; own-disease"
+risk,Motor Vehicle Accident,can,Yes,1.095,1.1,0.05,"original, trimmed; own-disease"
+risk,Fall,can,Yes,1.607,1.66,0.05,"original, trimmed; own-disease"
+risk,Influenza and Pneumonia,can,Yes,2.367,2.55,0.05,"original, trimmed; own-disease"
+risk,Kidney Diseases,can,Yes,2.151,2.29,0.05,"original, trimmed; own-disease"
+risk,Suicide,can,Yes,1.775,1.85,0.05,"original, trimmed; own-disease"
+risk,Liver Diseases,can,Yes,1.463,1.5,0.05,"original, trimmed; own-disease"
+risk,Septicemia,can,Yes,2.326,2.5,0.05,"original, trimmed; own-disease"
+risk,All other causes,can,Yes,1.463,1.5,0.05,"original, trimmed; own-disease"
+risk,Cardiovascular Diseases,can,No,0.9515,1,0.95,"original, trimmed; own-disease"
+risk,Coronary Heart Diseases,can,No,0.9515,1,0.95,"original, trimmed; own-disease"
+risk,Stroke,can,No,0.9602,1,0.95,"original, trimmed; own-disease"
+risk,Cancer,can,No,0.8,1,0.95,"original, trimmed; own-disease"
+risk,COVID-19,can,No,0.9281,1,0.95,"original, trimmed; own-disease"
+risk,Alzheimer’s Disease,can,No,1,1,0.95,"original, trimmed; own-disease"
+risk,Chronic Lower Respiratory Diseases,can,No,0.9264,1,0.95,"original, trimmed; own-disease"
+risk,Diabetes,can,No,0.9629,1,0.95,"original, trimmed; own-disease"
+risk,Drug Overdose,can,No,0.995,1,0.95,"original, trimmed; own-disease"
+risk,Motor Vehicle Accident,can,No,0.995,1,0.95,"original, trimmed; own-disease"
+risk,Fall,can,No,0.9681,1,0.95,"original, trimmed; own-disease"
+risk,Influenza and Pneumonia,can,No,0.9281,1,0.95,"original, trimmed; own-disease"
+risk,Kidney Diseases,can,No,0.9394,1,0.95,"original, trimmed; own-disease"
+risk,Suicide,can,No,0.9592,1,0.95,"original, trimmed; own-disease"
+risk,Liver Diseases,can,No,0.9756,1,0.95,"original, trimmed; own-disease"
+risk,Septicemia,can,No,0.9302,1,0.95,"original, trimmed; own-disease"
+risk,All other causes,can,No,0.9756,1,0.95,"original, trimmed; own-disease"
+risk,Cardiovascular Diseases,alz,Yes,1.422,1.5,0.11,own-disease; original
+risk,Coronary Heart Diseases,alz,Yes,1.258,1.3,0.11,own-disease; original
+risk,Stroke,alz,Yes,1.654,1.8,0.11,own-disease; original
+risk,Cancer,alz,Yes,1,1,0.11,own-disease; original
+risk,COVID-19,alz,Yes,2.459,3,0.11,own-disease; original
+risk,Alzheimer’s Disease,alz,Yes,8.011,60,0.11,own-disease; original
+risk,Chronic Lower Respiratory Diseases,alz,Yes,1.422,1.5,0.11,own-disease; original
+risk,Diabetes,alz,Yes,2.459,3,0.11,own-disease; original
+risk,Drug Overdose,alz,Yes,1,1,0.11,own-disease; original
+risk,Motor Vehicle Accident,alz,Yes,1,1,0.11,own-disease; original
+risk,Fall,alz,Yes,2.146,2.5,0.11,own-disease; original
+risk,Influenza and Pneumonia,alz,Yes,3.008,4,0.11,own-disease; original
+risk,Kidney Diseases,alz,Yes,1.422,1.5,0.11,own-disease; original
+risk,Suicide,alz,Yes,1,1,0.11,own-disease; original
+risk,Liver Diseases,alz,Yes,1,1,0.11,own-disease; original
+risk,Septicemia,alz,Yes,2.146,2.5,0.11,own-disease; original
+risk,All other causes,alz,Yes,2.459,3,0.11,own-disease; original
+risk,Cardiovascular Diseases,alz,No,0.9479,1,0.89,own-disease; original
+risk,Coronary Heart Diseases,alz,No,0.9681,1,0.89,own-disease; original
+risk,Stroke,alz,No,0.9191,1,0.89,own-disease; original
+risk,Cancer,alz,No,1,1,0.89,own-disease; original
+risk,COVID-19,alz,No,0.8197,1,0.89,own-disease; original
+risk,Alzheimer’s Disease,alz,No,0.1335,1,0.89,own-disease; original
+risk,Chronic Lower Respiratory Diseases,alz,No,0.9479,1,0.89,own-disease; original
+risk,Diabetes,alz,No,0.8197,1,0.89,own-disease; original
+risk,Drug Overdose,alz,No,1,1,0.89,own-disease; original
+risk,Motor Vehicle Accident,alz,No,1,1,0.89,own-disease; original
+risk,Fall,alz,No,0.8584,1,0.89,own-disease; original
+risk,Influenza and Pneumonia,alz,No,0.7519,1,0.89,own-disease; original
+risk,Kidney Diseases,alz,No,0.9479,1,0.89,own-disease; original
+risk,Suicide,alz,No,1,1,0.89,own-disease; original
+risk,Liver Diseases,alz,No,1,1,0.89,own-disease; original
+risk,Septicemia,alz,No,0.8584,1,0.89,own-disease; original
+risk,All other causes,alz,No,0.8197,1,0.89,own-disease; original
+risk,Cardiovascular Diseases,fcvd,Yes,1.176,1.3,0.35,gharios2021; tamosiunas2015
+risk,Coronary Heart Diseases,fcvd,Yes,1.228,1.4,0.35,gharios2021; tamosiunas2015
+risk,Stroke,fcvd,Yes,1.176,1.3,0.35,gharios2021; tamosiunas2015
+risk,Cancer,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,COVID-19,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,Alzheimer’s Disease,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,Chronic Lower Respiratory Diseases,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,Diabetes,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,Drug Overdose,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,Motor Vehicle Accident,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,Fall,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,Influenza and Pneumonia,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,Kidney Diseases,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,Suicide,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,Liver Diseases,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,Septicemia,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,All other causes,fcvd,Yes,1,1,0.35,gharios2021; tamosiunas2015
+risk,Cardiovascular Diseases,fcvd,No,0.905,1,0.65,gharios2021; tamosiunas2015
+risk,Coronary Heart Diseases,fcvd,No,0.8772,1,0.65,gharios2021; tamosiunas2015
+risk,Stroke,fcvd,No,0.905,1,0.65,gharios2021; tamosiunas2015
+risk,Cancer,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,COVID-19,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,Alzheimer’s Disease,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,Chronic Lower Respiratory Diseases,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,Diabetes,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,Drug Overdose,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,Motor Vehicle Accident,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,Fall,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,Influenza and Pneumonia,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,Kidney Diseases,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,Suicide,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,Liver Diseases,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,Septicemia,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,All other causes,fcvd,No,1,1,0.65,gharios2021; tamosiunas2015
+risk,Cardiovascular Diseases,fcopd,Yes,1,1,0.1,original
+risk,Coronary Heart Diseases,fcopd,Yes,1,1,0.1,original
+risk,Stroke,fcopd,Yes,1,1,0.1,original
+risk,Cancer,fcopd,Yes,1,1,0.1,original
+risk,COVID-19,fcopd,Yes,1,1,0.1,original
+risk,Alzheimer’s Disease,fcopd,Yes,1,1,0.1,original
+risk,Chronic Lower Respiratory Diseases,fcopd,Yes,1.485,1.57,0.1,original
+risk,Diabetes,fcopd,Yes,1,1,0.1,original
+risk,Drug Overdose,fcopd,Yes,1,1,0.1,original
+risk,Motor Vehicle Accident,fcopd,Yes,1,1,0.1,original
+risk,Fall,fcopd,Yes,1,1,0.1,original
+risk,Influenza and Pneumonia,fcopd,Yes,1,1,0.1,original
+risk,Kidney Diseases,fcopd,Yes,1,1,0.1,original
+risk,Suicide,fcopd,Yes,1,1,0.1,original
+risk,Liver Diseases,fcopd,Yes,1,1,0.1,original
+risk,Septicemia,fcopd,Yes,1,1,0.1,original
+risk,All other causes,fcopd,Yes,1,1,0.1,original
+risk,Cardiovascular Diseases,fcopd,No,1,1,0.9,original
+risk,Coronary Heart Diseases,fcopd,No,1,1,0.9,original
+risk,Stroke,fcopd,No,1,1,0.9,original
+risk,Cancer,fcopd,No,1,1,0.9,original
+risk,COVID-19,fcopd,No,1,1,0.9,original
+risk,Alzheimer’s Disease,fcopd,No,1,1,0.9,original
+risk,Chronic Lower Respiratory Diseases,fcopd,No,0.9461,1,0.9,original
+risk,Diabetes,fcopd,No,1,1,0.9,original
+risk,Drug Overdose,fcopd,No,1,1,0.9,original
+risk,Motor Vehicle Accident,fcopd,No,1,1,0.9,original
+risk,Fall,fcopd,No,1,1,0.9,original
+risk,Influenza and Pneumonia,fcopd,No,1,1,0.9,original
+risk,Kidney Diseases,fcopd,No,1,1,0.9,original
+risk,Suicide,fcopd,No,1,1,0.9,original
+risk,Liver Diseases,fcopd,No,1,1,0.9,original
+risk,Septicemia,fcopd,No,1,1,0.9,original
+risk,All other causes,fcopd,No,1,1,0.9,original
+risk,Cardiovascular Diseases,fdia,Yes,1,1,0.3,interact2013
+risk,Coronary Heart Diseases,fdia,Yes,1,1,0.3,interact2013
+risk,Stroke,fdia,Yes,1,1,0.3,interact2013
+risk,Cancer,fdia,Yes,1,1,0.3,interact2013
+risk,COVID-19,fdia,Yes,1,1,0.3,interact2013
+risk,Alzheimer’s Disease,fdia,Yes,1,1,0.3,interact2013
+risk,Chronic Lower Respiratory Diseases,fdia,Yes,1,1,0.3,interact2013
+risk,Diabetes,fdia,Yes,1.69,2.4,0.3,interact2013
+risk,Drug Overdose,fdia,Yes,1,1,0.3,interact2013
+risk,Motor Vehicle Accident,fdia,Yes,1,1,0.3,interact2013
+risk,Fall,fdia,Yes,1,1,0.3,interact2013
+risk,Influenza and Pneumonia,fdia,Yes,1,1,0.3,interact2013
+risk,Kidney Diseases,fdia,Yes,1,1,0.3,interact2013
+risk,Suicide,fdia,Yes,1,1,0.3,interact2013
+risk,Liver Diseases,fdia,Yes,1,1,0.3,interact2013
+risk,Septicemia,fdia,Yes,1,1,0.3,interact2013
+risk,All other causes,fdia,Yes,1,1,0.3,interact2013
+risk,Cardiovascular Diseases,fdia,No,1,1,0.7,interact2013
+risk,Coronary Heart Diseases,fdia,No,1,1,0.7,interact2013
+risk,Stroke,fdia,No,1,1,0.7,interact2013
+risk,Cancer,fdia,No,1,1,0.7,interact2013
+risk,COVID-19,fdia,No,1,1,0.7,interact2013
+risk,Alzheimer’s Disease,fdia,No,1,1,0.7,interact2013
+risk,Chronic Lower Respiratory Diseases,fdia,No,1,1,0.7,interact2013
+risk,Diabetes,fdia,No,0.7042,1,0.7,interact2013
+risk,Drug Overdose,fdia,No,1,1,0.7,interact2013
+risk,Motor Vehicle Accident,fdia,No,1,1,0.7,interact2013
+risk,Fall,fdia,No,1,1,0.7,interact2013
+risk,Influenza and Pneumonia,fdia,No,1,1,0.7,interact2013
+risk,Kidney Diseases,fdia,No,1,1,0.7,interact2013
+risk,Suicide,fdia,No,1,1,0.7,interact2013
+risk,Liver Diseases,fdia,No,1,1,0.7,interact2013
+risk,Septicemia,fdia,No,1,1,0.7,interact2013
+risk,All other causes,fdia,No,1,1,0.7,interact2013
+risk,Cardiovascular Diseases,fdep,Yes,1,1,0.2,trimmed
+risk,Coronary Heart Diseases,fdep,Yes,1,1,0.2,trimmed
+risk,Stroke,fdep,Yes,1,1,0.2,trimmed
+risk,Cancer,fdep,Yes,1,1,0.2,trimmed
+risk,COVID-19,fdep,Yes,1,1,0.2,trimmed
+risk,Alzheimer’s Disease,fdep,Yes,1,1,0.2,trimmed
+risk,Chronic Lower Respiratory Diseases,fdep,Yes,1,1,0.2,trimmed
+risk,Diabetes,fdep,Yes,1,1,0.2,trimmed
+risk,Drug Overdose,fdep,Yes,1,1,0.2,trimmed
+risk,Motor Vehicle Accident,fdep,Yes,1,1,0.2,trimmed
+risk,Fall,fdep,Yes,1,1,0.2,trimmed
+risk,Influenza and Pneumonia,fdep,Yes,1,1,0.2,trimmed
+risk,Kidney Diseases,fdep,Yes,1,1,0.2,trimmed
+risk,Suicide,fdep,Yes,1.552,1.8,0.2,trimmed
+risk,Liver Diseases,fdep,Yes,1,1,0.2,trimmed
+risk,Septicemia,fdep,Yes,1,1,0.2,trimmed
+risk,All other causes,fdep,Yes,1,1,0.2,trimmed
+risk,Cardiovascular Diseases,fdep,No,1,1,0.8,trimmed
+risk,Coronary Heart Diseases,fdep,No,1,1,0.8,trimmed
+risk,Stroke,fdep,No,1,1,0.8,trimmed
+risk,Cancer,fdep,No,1,1,0.8,trimmed
+risk,COVID-19,fdep,No,1,1,0.8,trimmed
+risk,Alzheimer’s Disease,fdep,No,1,1,0.8,trimmed
+risk,Chronic Lower Respiratory Diseases,fdep,No,1,1,0.8,trimmed
+risk,Diabetes,fdep,No,1,1,0.8,trimmed
+risk,Drug Overdose,fdep,No,1,1,0.8,trimmed
+risk,Motor Vehicle Accident,fdep,No,1,1,0.8,trimmed
+risk,Fall,fdep,No,1,1,0.8,trimmed
+risk,Influenza and Pneumonia,fdep,No,1,1,0.8,trimmed
+risk,Kidney Diseases,fdep,No,1,1,0.8,trimmed
+risk,Suicide,fdep,No,0.8621,1,0.8,trimmed
+risk,Liver Diseases,fdep,No,1,1,0.8,trimmed
+risk,Septicemia,fdep,No,1,1,0.8,trimmed
+risk,All other causes,fdep,No,1,1,0.8,trimmed
+risk,Cardiovascular Diseases,fcan,Yes,1,1,0.4,trimmed
+risk,Coronary Heart Diseases,fcan,Yes,1,1,0.4,trimmed
+risk,Stroke,fcan,Yes,1,1,0.4,trimmed
+risk,Cancer,fcan,Yes,1.161,1.3,0.4,trimmed
+risk,COVID-19,fcan,Yes,1,1,0.4,trimmed
+risk,Alzheimer’s Disease,fcan,Yes,1,1,0.4,trimmed
+risk,Chronic Lower Respiratory Diseases,fcan,Yes,1,1,0.4,trimmed
+risk,Diabetes,fcan,Yes,1,1,0.4,trimmed
+risk,Drug Overdose,fcan,Yes,1,1,0.4,trimmed
+risk,Motor Vehicle Accident,fcan,Yes,1,1,0.4,trimmed
+risk,Fall,fcan,Yes,1,1,0.4,trimmed
+risk,Influenza and Pneumonia,fcan,Yes,1,1,0.4,trimmed
+risk,Kidney Diseases,fcan,Yes,1,1,0.4,trimmed
+risk,Suicide,fcan,Yes,1,1,0.4,trimmed
+risk,Liver Diseases,fcan,Yes,1,1,0.4,trimmed
+risk,Septicemia,fcan,Yes,1,1,0.4,trimmed
+risk,All other causes,fcan,Yes,1,1,0.4,trimmed
+risk,Cardiovascular Diseases,fcan,No,1,1,0.6,trimmed
+risk,Coronary Heart Diseases,fcan,No,1,1,0.6,trimmed
+risk,Stroke,fcan,No,1,1,0.6,trimmed
+risk,Cancer,fcan,No,0.8929,1,0.6,trimmed
+risk,COVID-19,fcan,No,1,1,0.6,trimmed
+risk,Alzheimer’s Disease,fcan,No,1,1,0.6,trimmed
+risk,Chronic Lower Respiratory Diseases,fcan,No,1,1,0.6,trimmed
+risk,Diabetes,fcan,No,1,1,0.6,trimmed
+risk,Drug Overdose,fcan,No,1,1,0.6,trimmed
+risk,Motor Vehicle Accident,fcan,No,1,1,0.6,trimmed
+risk,Fall,fcan,No,1,1,0.6,trimmed
+risk,Influenza and Pneumonia,fcan,No,1,1,0.6,trimmed
+risk,Kidney Diseases,fcan,No,1,1,0.6,trimmed
+risk,Suicide,fcan,No,1,1,0.6,trimmed
+risk,Liver Diseases,fcan,No,1,1,0.6,trimmed
+risk,Septicemia,fcan,No,1,1,0.6,trimmed
+risk,All other causes,fcan,No,1,1,0.6,trimmed
+risk,Cardiovascular Diseases,falz,Yes,1,1,0.15,original
+risk,Coronary Heart Diseases,falz,Yes,1,1,0.15,original
+risk,Stroke,falz,Yes,1,1,0.15,original
+risk,Cancer,falz,Yes,1,1,0.15,original
+risk,COVID-19,falz,Yes,1,1,0.15,original
+risk,Alzheimer’s Disease,falz,Yes,1.538,1.7,0.15,original
+risk,Chronic Lower Respiratory Diseases,falz,Yes,1,1,0.15,original
+risk,Diabetes,falz,Yes,1,1,0.15,original
+risk,Drug Overdose,falz,Yes,1,1,0.15,original
+risk,Motor Vehicle Accident,falz,Yes,1,1,0.15,original
+risk,Fall,falz,Yes,1,1,0.15,original
+risk,Influenza and Pneumonia,falz,Yes,1,1,0.15,original
+risk,Kidney Diseases,falz,Yes,1,1,0.15,original
+risk,Suicide,falz,Yes,1,1,0.15,original
+risk,Liver Diseases,falz,Yes,1,1,0.15,original
+risk,Septicemia,falz,Yes,1,1,0.15,original
+risk,All other causes,falz,Yes,1,1,0.15,original
+risk,Cardiovascular Diseases,falz,No,1,1,0.85,original
+risk,Coronary Heart Diseases,falz,No,1,1,0.85,original
+risk,Stroke,falz,No,1,1,0.85,original
+risk,Cancer,falz,No,1,1,0.85,original
+risk,COVID-19,falz,No,1,1,0.85,original
+risk,Alzheimer’s Disease,falz,No,0.905,1,0.85,original
+risk,Chronic Lower Respiratory Diseases,falz,No,1,1,0.85,original
+risk,Diabetes,falz,No,1,1,0.85,original
+risk,Drug Overdose,falz,No,1,1,0.85,original
+risk,Motor Vehicle Accident,falz,No,1,1,0.85,original
+risk,Fall,falz,No,1,1,0.85,original
+risk,Influenza and Pneumonia,falz,No,1,1,0.85,original
+risk,Kidney Diseases,falz,No,1,1,0.85,original
+risk,Suicide,falz,No,1,1,0.85,original
+risk,Liver Diseases,falz,No,1,1,0.85,original
+risk,Septicemia,falz,No,1,1,0.85,original
+risk,All other causes,falz,No,1,1,0.85,original

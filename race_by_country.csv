@@ -1,0 +1,14 @@
+country,race,years_vs_average,multiplier,source
+Canada,White,0,1,reference group
+Canada,Black,3.5,0.69,statcan2023
+Canada,Indigenous,-7.6,2.04,statcan2019
+United Kingdom,White,-0.3,1.03,ons2021
+United Kingdom,Black,3.2,0.711,ons2021
+United Kingdom,Asian,2.5,0.767,ons2021
+United Kingdom,Other,3.7,0.672,ons2021
+Australia,Indigenous,-8.2,2.44,abs2023
+New Zealand,White,1,0.897,statsnz2025
+New Zealand,Asian,4.5,0.6,statsnz2025
+New Zealand,Indigenous,-6,1.82,statsnz2025
+Brazil,White,2.7,0.792,imds2024
+Brazil,Black,-2.2,1.2,imds2024
