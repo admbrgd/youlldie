@@ -1,0 +1,188 @@
+cause,age_from,deaths
+All causes,0,20145
+Septicemia,0,144
+Cancer,0,47
+Diabetes,0,0
+Alzheimer’s Disease,0,0
+Cardiovascular Diseases,0,344
+Coronary Heart Diseases,0,14
+Stroke,0,80
+Influenza and Pneumonia,0,146
+Chronic Lower Respiratory Diseases,0,0
+Liver Diseases,0,0
+Kidney Diseases,0,31
+Motor Vehicle Accident,0,78
+Fall,0,0
+Drug Overdose,0,27
+Suicide,0,0
+COVID-19,0,59
+All causes,1,4059
+Septicemia,1,68
+Cancer,1,269
+Diabetes,1,0
+Alzheimer’s Disease,1,0
+Cardiovascular Diseases,1,193
+Coronary Heart Diseases,1,0
+Stroke,1,53
+Influenza and Pneumonia,1,142
+Chronic Lower Respiratory Diseases,1,38
+Liver Diseases,1,0
+Kidney Diseases,1,10
+Motor Vehicle Accident,1,345
+Fall,1,18
+Drug Overdose,1,69
+Suicide,1,0
+COVID-19,1,44
+All causes,5,6005
+Septicemia,5,86
+Cancer,5,850
+Diabetes,5,45
+Alzheimer’s Disease,5,0
+Cardiovascular Diseases,5,297
+Coronary Heart Diseases,5,11
+Stroke,5,103
+Influenza and Pneumonia,5,115
+Chronic Lower Respiratory Diseases,5,104
+Liver Diseases,5,0
+Kidney Diseases,5,13
+Motor Vehicle Accident,5,839
+Fall,5,26
+Drug Overdose,5,92
+Suicide,5,487
+COVID-19,5,50
+All causes,15,33711
+Septicemia,15,133
+Cancer,15,1463
+Diabetes,15,259
+Alzheimer’s Disease,15,0
+Cardiovascular Diseases,15,1061
+Coronary Heart Diseases,15,95
+Stroke,15,162
+Influenza and Pneumonia,15,157
+Chronic Lower Respiratory Diseases,15,219
+Liver Diseases,15,61
+Kidney Diseases,15,66
+Motor Vehicle Accident,15,7216
+Fall,15,148
+Drug Overdose,15,5462
+Suicide,15,5936
+COVID-19,15,91
+All causes,25,67449
+Septicemia,25,391
+Cancer,25,3503
+Diabetes,25,1110
+Alzheimer’s Disease,25,0
+Cardiovascular Diseases,25,4409
+Coronary Heart Diseases,25,882
+Stroke,25,579
+Influenza and Pneumonia,25,458
+Chronic Lower Respiratory Diseases,25,327
+Liver Diseases,25,1626
+Kidney Diseases,25,356
+Motor Vehicle Accident,25,7866
+Fall,25,332
+Drug Overdose,25,20097
+Suicide,25,8453
+COVID-19,25,248
+All causes,35,105336
+Septicemia,35,987
+Cancer,35,11291
+Diabetes,35,2604
+Alzheimer’s Disease,35,11
+Cardiovascular Diseases,35,14797
+Coronary Heart Diseases,35,4666
+Stroke,35,2057
+Influenza and Pneumonia,35,967
+Chronic Lower Respiratory Diseases,35,669
+Liver Diseases,35,5013
+Kidney Diseases,35,939
+Motor Vehicle Accident,35,6799
+Fall,35,677
+Drug Overdose,35,26286
+Suicide,35,8533
+COVID-19,35,518
+All causes,45,166773
+Septicemia,45,2320
+Cancer,45,32867
+Diabetes,45,6653
+Alzheimer’s Disease,45,109
+Cardiovascular Diseases,45,38839
+Coronary Heart Diseases,45,16132
+Stroke,45,5364
+Influenza and Pneumonia,45,1739
+Chronic Lower Respiratory Diseases,45,2641
+Liver Diseases,45,8866
+Kidney Diseases,45,2442
+Motor Vehicle Accident,45,5733
+Fall,45,1250
+Drug Overdose,45,20757
+Suicide,45,7653
+COVID-19,45,1136
+All causes,55,376534
+Septicemia,55,5665
+Cancer,55,101714
+Diabetes,55,15958
+Alzheimer’s Disease,55,1365
+Cardiovascular Diseases,55,100936
+Coronary Heart Diseases,55,46272
+Stroke,55,13425
+Influenza and Pneumonia,55,4602
+Chronic Lower Respiratory Diseases,55,15748
+Liver Diseases,55,14764
+Kidney Diseases,55,6196
+Motor Vehicle Accident,55,6297
+Fall,55,3172
+Drug Overdose,55,19701
+Suicide,55,7816
+COVID-19,55,3688
+All causes,65,627680
+Septicemia,65,10333
+Cancer,65,180690
+Diabetes,65,25489
+Alzheimer’s Disease,65,8891
+Cardiovascular Diseases,65,176375
+Coronary Heart Diseases,65,77897
+Stroke,65,27668
+Influenza and Pneumonia,65,9005
+Chronic Lower Respiratory Diseases,65,38548
+Liver Diseases,65,13009
+Kidney Diseases,65,12265
+Motor Vehicle Accident,65,4985
+Fall,65,6650
+Drug Overdose,65,6837
+Suicide,65,5462
+COVID-19,65,8894
+All causes,75,798188
+Septicemia,75,12010
+Cancer,75,177816
+Diabetes,75,25606
+Alzheimer’s Disease,75,35402
+Cardiovascular Diseases,75,240631
+Coronary Heart Diseases,75,93686
+Stroke,75,46825
+Influenza and Pneumonia,75,12623
+Chronic Lower Respiratory Diseases,75,50426
+Liver Diseases,75,6802
+Kidney Diseases,75,16505
+Motor Vehicle Accident,75,3289
+Fall,75,13719
+Drug Overdose,75,787
+Suicide,75,3571
+COVID-19,75,15417
+All causes,85,885004
+Septicemia,85,9571
+Cancer,85,102839
+Diabetes,85,17455
+Alzheimer’s Disease,85,68255
+Cardiovascular Diseases,85,333154
+Coronary Heart Diseases,85,109801
+Stroke,85,66320
+Influenza and Pneumonia,85,15231
+Chronic Lower Respiratory Diseases,85,36629
+Liver Diseases,85,2076
+Kidney Diseases,85,16430
+Motor Vehicle Accident,85,1313
+Fall,85,21031
+Drug Overdose,85,179
+Suicide,85,1404
+COVID-19,85,19786
